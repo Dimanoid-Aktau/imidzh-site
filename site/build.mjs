@@ -43,7 +43,7 @@ function render(code) {
     bbox: S.bbox,
     year: S.year,
     photoHero: S.photo_hero ? ` style="--photo:url('${S.photo_hero}')"` : '',  // путь от styles.css
-    photoAbout: S.photo_about ? ` style="--photo:url('${base}assets/${S.photo_about}')"` : '',
+    photoAbout: S.photo_about ? ` style="--photo:url('${S.photo_about}')"` : '',  // путь от styles.css
 
     hreflang: [...LANGS, 'x-default']
       .map((l) => `<link rel="alternate" hreflang="${l}" href="${S.origin}/${DIR[l === 'x-default' ? 'ru' : l]}">`)
