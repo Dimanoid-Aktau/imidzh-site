@@ -607,6 +607,12 @@ section{padding:clamp(64px,8vw,116px) 0}
 }
 
 @media (max-width:980px){
+  /* на узком экране текст лежит поверх лица — затемняем сверху вниз */
+  .hero__bg{background-position:60% center}
+  .hero__bg::after{background:linear-gradient(180deg,
+    rgba(21,44,38,.93) 0%, rgba(21,44,38,.72) 42%,
+    rgba(21,44,38,.86) 78%, rgba(21,44,38,.94) 100%)}
+
   :root{--hdr-h:72px}
   .burger{display:block}
   .nav{
