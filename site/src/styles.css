@@ -345,11 +345,11 @@ section{padding:clamp(64px,8vw,116px) 0}
 .services{background:linear-gradient(to bottom,var(--cream),#EFE6D2)}
 /* три карточки по 450 в ряд не помещаются в обычный контейнер */
 .services .wrap{max-width:none;padding-inline:var(--pad-wide)}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+.cards{display:flex;flex-wrap:wrap;justify-content:center;
   gap:clamp(18px,1.7vw,26px);list-style:none;margin:0;padding:0}
-@media (max-width:1180px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:720px){.cards{grid-template-columns:1fr}}
-.card{
+/* ниже 1180 широкий отступ не оставляет места двум карточкам в ряд */
+@media (max-width:1180px){.services .wrap{padding-inline:var(--pad)}}
+.card{flex:0 1 390px;max-width:390px;
   position:relative;display:flex;flex-direction:column;
   padding:clamp(26px,2.4vw,36px);
   background:rgba(255,255,255,.58);
