@@ -344,7 +344,7 @@ section{padding:clamp(64px,8vw,116px) 0}
    ───────────────────────────────────────────── */
 .services{background:linear-gradient(to bottom,var(--cream),#EFE6D2)}
 /* три карточки по 450 в ряд не помещаются в обычный контейнер */
-.services .wrap{max-width:1520px}
+.services .wrap{max-width:1560px}
 .cards{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(18px,1.7vw,26px);list-style:none;margin:0;padding:0}
 .card{flex:0 1 450px;max-width:450px;
   position:relative;display:flex;flex-direction:column;
