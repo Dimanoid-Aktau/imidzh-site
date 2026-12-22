@@ -530,8 +530,9 @@ section{padding:clamp(64px,8vw,116px) 0}
 .map__flat{display:none;place-items:center;gap:16px;text-align:center;
   height:clamp(300px,42vw,440px);padding:30px;
   background:linear-gradient(160deg,var(--green),var(--green-d));color:var(--cream)}
-.map.is-flat iframe{display:none}
-.map.is-flat .map__flat{display:grid;align-content:center}
+.map.is-flat iframe{opacity:0;pointer-events:none}
+.map.is-flat .map__flat{display:grid;align-content:center;position:absolute;inset:0}
+.map{position:relative}
 .map__pin svg{width:42px;height:42px;color:var(--gold)}
 .map__flat p{margin:0;max-width:30ch;font:400 clamp(16px,1.3vw,18px)/1.6 var(--sans)}
 .btn--dark{border-color:rgba(199,164,90,.55);color:var(--gold-l)}
