@@ -58,7 +58,7 @@ for (const [from, to] of Object.entries(PAGES)) {
   // фотографии — внутрь файла, чтобы он остался одним файлом
   for (const f of readdirSync(dist('assets')).filter((f) => f.endsWith('.jpg'))) {
     const uri = dataUri(f, 'image/jpeg');
-    html = html.split(`assets/${f}`).join(uri);
+    html = html.split(`assets/${f}`).join(uri).split(`url('${f}')`).join(`url('${uri}')`);
   }
 
   // абсолютные ссылки на сайт в og:image и JSON-LD остаются — они для поисковиков

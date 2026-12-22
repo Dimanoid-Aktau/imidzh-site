@@ -42,7 +42,7 @@ function render(code) {
     lon: S.lon,
     bbox: S.bbox,
     year: S.year,
-    photoHero: S.photo_hero ? ` style="--photo:url('${base}assets/${S.photo_hero}')"` : '',
+    photoHero: S.photo_hero ? ` style="--photo:url('${S.photo_hero}')"` : '',  // путь от styles.css
     photoAbout: S.photo_about ? ` style="--photo:url('${base}assets/${S.photo_about}')"` : '',
 
     hreflang: [...LANGS, 'x-default']
@@ -57,7 +57,7 @@ function render(code) {
 
     services: t.services.map((s, i) => `
       <li class="card reveal" style="--d:${i * 70}ms">
-        <div class="card__ph"${s.img ? ` style="--photo:url('${base}assets/${s.img}')"` : ''}></div>
+        <div class="card__ph"${s.img ? ` style="--photo:url('${s.img}')"` : ''}></div>
         <span class="card__n">${esc(s.n)}</span>
         <h3 class="card__t">${esc(s.t)}</h3>
         <p class="card__d">${esc(s.d)}</p>
