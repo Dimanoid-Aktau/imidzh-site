@@ -66,15 +66,19 @@ function render(code) {
         </a>
       </li>`).join(''),
 
-    price: t.price.map((card, i) => `
-      <div class="pcard reveal" style="--d:${i * 90}ms">
-        <h3 class="pcard__t">${esc(card.t)}</h3>
-        <dl class="pcard__l">
-          ${card.rows.map(([label, value]) => value
-            ? `<div class="pcard__r"><dt>${esc(label)}</dt><dd>${esc(value)}&nbsp;${esc(t.price_cur)}</dd></div>`
-            : `<div class="pcard__g">${esc(label)}</div>`).join('\n          ')}
-        </dl>
-      </div>`).join(''),
+    price: t.price.map((sec, i) => `
+      <section class="price__sec reveal" style="--d:${i * 90}ms">
+        <h3 class="price__st">${esc(sec.t)}</h3>
+        <div class="price__cols">
+          ${sec.groups.map((g) => `
+          <div class="pcard">
+            <h4 class="pcard__t">${esc(g.g)}</h4>
+            <dl class="pcard__l">
+              ${g.rows.map(([label, value]) => `<div class="pcard__r"><dt>${esc(label)}</dt><dd>${esc(value)}&nbsp;${esc(t.price_cur)}</dd></div>`).join('\n              ')}
+            </dl>
+          </div>`).join('')}
+        </div>
+      </section>`).join(''),
 
     serviceOptions: t.services.map((s) => `<option value="${esc(s.t)}">${esc(s.t)}</option>`).join('\n                '),
 

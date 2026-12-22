@@ -135,9 +135,17 @@
     /* map: some hosts block third-party frames — fall back to address + link */
     const frame = $('.map iframe');
     if (frame) {
+      const box = frame.closest('.map');
       let loaded = false;
-      frame.addEventListener('load', () => { loaded = true; });
-      setTimeout(() => { if (!loaded) frame.closest('.map').classList.add('is-flat'); }, 2500);
+      frame.addEventListener('load', () => { loaded = true; box.classList.remove('is-flat'); });
+      // кадр ленивый: грузиться он начинает, только когда карта подходит к экрану,
+      // поэтому ждём не с открытия страницы, а с этого момента
+      const watch = new IntersectionObserver((entries) => {
+        if (!entries.some((e) => e.isIntersecting)) return;
+        watch.disconnect();
+        setTimeout(() => { if (!loaded) box.classList.add('is-flat'); }, 7000);
+      }, { rootMargin: '300px' });
+      watch.observe(box);
     }
 
     /* footer year */
