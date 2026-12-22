@@ -708,7 +708,8 @@ section{padding:clamp(64px,8vw,116px) 0}
 .price{background:linear-gradient(to bottom,var(--cream),#EFE6D2)}
 .price .wrap{max-width:1300px}
 .price{padding-block:clamp(56px,5vw,80px)}
-.price__sec + .price__sec{margin-top:34px}
+.price__sec{padding:0}
+.price__sec + .price__sec{margin-top:40px}
 
 /* заголовок услуги и линия до края — вместо рамок вокруг каждой группы */
 .price__st{
