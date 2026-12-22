@@ -108,3 +108,26 @@ node build.mjs
 
 Подойдёт любой статический хостинг: обычный хостинг с FTP, Netlify, Cloudflare Pages,
 GitHub Pages. Просто загрузите содержимое `dist/` в корень сайта.
+
+## Сайт в интернете
+
+Адрес: https://dimanoid-aktau.github.io/imidzh-site/
+Репозиторий: https://github.com/Dimanoid-Aktau/imidzh-site
+
+Чтобы обновить сайт после правок:
+
+    node build.mjs && node test.mjs && node bundle.mjs
+
+затем скопировать содержимое `dist/` в корень репозитория, а папку `site/`
+оставить как есть, и сделать `git add -A && git commit && git push`.
+Через минуту GitHub опубликует новую версию сам.
+
+Когда появится свой домен (например imidzh.kz) — поменять `origin`
+в `src/i18n.json` и пересобрать: от него считаются canonical, sitemap и og:image.
+
+## Фотографии
+
+Исходники лежат в `../Фото для сайта` (имена по-русски, как у блоков).
+`photos.py` ужимает их до ширины 1100 px и кладёт в `src/photos`
+под латинскими именами, которые прописаны в `src/i18n.json` (поле `img`
+у каждой услуги) и в шаблоне (`award.jpg`).
