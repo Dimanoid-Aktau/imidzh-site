@@ -80,7 +80,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-l
   color:var(--cream);
   transition:background .45s var(--ease), height .45s var(--ease), box-shadow .45s var(--ease);
 }
-.hdr{background:var(--green)}
+.hdr{background:transparent}
 .hdr.is-stuck{height:70px;background:var(--green-d);box-shadow:0 1px 0 rgba(199,164,90,.28)}
 
 .hdr__in{
@@ -90,13 +90,13 @@ svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-l
 }
 
 /* logo — hard left */
-.brand{display:flex;align-items:center;color:var(--gold);flex:0 0 auto}
+.brand{display:flex;align-items:center;color:var(--gold);flex:1 1 0;min-width:0}
 .brand__logo{width:148px;height:53px;-webkit-mask-position:left center;mask-position:left center;transition:width .45s var(--ease),height .45s var(--ease)}
 .hdr.is-stuck .brand__logo{width:120px;height:43px}
 
 /* nav — dead centre of the viewport */
 .nav{
-  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  flex:0 0 auto;
   display:flex;align-items:center;gap:clamp(14px,2vw,30px);
   font:500 13px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;
   white-space:nowrap;
@@ -113,7 +113,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-l
 .nav a.is-active::after{transform:scaleX(1)}
 .nav__cta{display:none}
 
-.hdr__right{display:flex;align-items:center;gap:clamp(10px,1.4vw,20px);flex:0 0 auto;margin-left:auto}
+.hdr__right{display:flex;align-items:center;justify-content:flex-end;gap:clamp(10px,1.4vw,20px);flex:1 1 0;min-width:0}
 
 .lang{display:flex;align-items:center;gap:2px;padding:4px;border:1px solid rgba(243,236,220,.26);border-radius:999px}
 .lang a{
@@ -224,7 +224,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-l
 .arch__img{
   position:absolute;inset:0;
   background:var(--photo,linear-gradient(160deg,#E9DCCB,#DDB1A7 45%,#C9A98E));
-  background-size:cover;background-position:center;
+  background-size:cover;background-position:72% center;
 }
 .arch__img--2{background:var(--photo,linear-gradient(200deg,#E6DEC9,#CBB69A 50%,#AC9474))}
 .arch__crest{

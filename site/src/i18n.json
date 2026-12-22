@@ -8,10 +8,10 @@
     "lat": "43.6726",
     "lon": "51.1414",
     "bbox": "51.1314,43.6666,51.1514,43.6786",
-    "hours_open": "10:00",
-    "hours_close": "20:00",
+    "hours_open": "09:00",
+    "hours_close": "21:00",
     "year": "2025",
-    "photo_hero": "",
+    "photo_hero": "hero.jpg",
     "photo_about": "",
     "stat_services": "8"
   },
@@ -42,7 +42,7 @@
     "perk1": "Лауреат Премии 2ГИС 2025",
     "perk2": "Мастера с опытом от 5 лет",
     "perk3": "Подскажем, что подойдёт именно вам",
-    "perk4": "Работаем ежедневно с 10:00 до 20:00",
+    "perk4": "Работаем ежедневно с 09:00 до 21:00",
     "about_eyebrow": "О нас",
     "about_t1": "Здесь вас",
     "about_t2": "всегда ждут",
@@ -111,7 +111,7 @@
     "c_address": "г. Актау, 17 микрорайон, ЖК «Жайлы Мекен»",
     "c_phone_l": "Телефон и WhatsApp",
     "c_hours_l": "Часы работы",
-    "c_hours": "Ежедневно, 10:00 — 20:00",
+    "c_hours": "Ежедневно, 09:00 — 21:00",
     "c_social_l": "Мы в соцсетях",
     "c_route": "Построить маршрут",
     "c_map_title": "Карта расположения салона «Имидж» в Актау",
@@ -346,7 +346,8 @@
         ]
       }
     ],
-    "nav_price": "Цены"
+    "nav_price": "Цены",
+    "hero_photo_alt": "Вечерний макияж, работа мастеров салона «Имидж»"
   },
   "kk": {
     "code": "kk",
@@ -375,7 +376,7 @@
     "perk1": "2ГИС 2025 сыйлығының лауреаты",
     "perk2": "Тәжірибесі 5 жылдан асқан шеберлер",
     "perk3": "Сізге не жарасатынын айтамыз",
-    "perk4": "Күн сайын 10:00-ден 20:00-ге дейін",
+    "perk4": "Күн сайын 09:00-ден 21:00-ге дейін",
     "about_eyebrow": "Біз туралы",
     "about_t1": "Сізді мұнда",
     "about_t2": "әрқашан күтеді",
@@ -444,7 +445,7 @@
     "c_address": "Ақтау қ., 17 шағын аудан, «Жайлы Мекен» тұрғын үй кешені",
     "c_phone_l": "Телефон және WhatsApp",
     "c_hours_l": "Жұмыс уақыты",
-    "c_hours": "Күн сайын, 10:00 — 20:00",
+    "c_hours": "Күн сайын, 09:00 — 21:00",
     "c_social_l": "Әлеуметтік желілерде",
     "c_route": "Бағыт құру",
     "c_map_title": "Ақтаудағы «Имидж» салонының орналасу картасы",
@@ -679,7 +680,8 @@
         ]
       }
     ],
-    "nav_price": "Бағалар"
+    "nav_price": "Бағалар",
+    "hero_photo_alt": "«Имидж» салоны шеберлерінің кешкі макияж жұмысы"
   },
   "en": {
     "code": "en",
@@ -708,7 +710,7 @@
     "perk1": "Winner of the 2GIS Award 2025",
     "perk2": "Stylists with 5+ years of practice",
     "perk3": "We will tell you what suits you",
-    "perk4": "Open every day, 10:00 to 20:00",
+    "perk4": "Open every day, 09:00 to 21:00",
     "about_eyebrow": "About us",
     "about_t1": "You are always",
     "about_t2": "welcome here",
@@ -777,7 +779,7 @@
     "c_address": "Aktau, 17th microdistrict, Zhaily Meken residential complex",
     "c_phone_l": "Phone and WhatsApp",
     "c_hours_l": "Opening hours",
-    "c_hours": "Daily, 10:00 — 20:00",
+    "c_hours": "Daily, 09:00 — 21:00",
     "c_social_l": "Follow us",
     "c_route": "Get directions",
     "c_map_title": "Map showing Imidzh beauty salon in Aktau",
@@ -1012,6 +1014,7 @@
         ]
       }
     ],
-    "nav_price": "Prices"
+    "nav_price": "Prices",
+    "hero_photo_alt": "Evening makeup by the Imidzh team"
   }
 }
