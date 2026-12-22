@@ -1,0 +1,10 @@
+{
+  "name": "imidzh-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs && node bundle.mjs",
+    "test": "node build.mjs && node test.mjs",
+    "logo": "python split-logo.py && python make-raster.py ../Vector_logo_in_black_and_b30823f0_2K.jpg dist/assets"
+  }
+}

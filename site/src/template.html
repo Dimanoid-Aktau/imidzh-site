@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="{{code}}" data-i18n="{{@i18njs}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{meta_title}}</title>
+<meta name="description" content="{{meta_desc}}">
+<meta name="claude:search" content="{{@search}}">
+<link rel="canonical" href="{{@canonical}}">
+{{@hreflang}}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Imidzh Beauty Studio">
+<meta property="og:locale" content="{{locale}}">
+<meta property="og:title" content="{{meta_title}}">
+<meta property="og:description" content="{{meta_desc}}">
+<meta property="og:url" content="{{@canonical}}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image" content="{{@origin}}/assets/og.jpg">
+<meta name="theme-color" content="#1F4138">
+<link rel="icon" href="{{@base}}assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="{{@base}}assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap">
+<script>document.documentElement.className="js"</script>
+<link rel="stylesheet" href="{{@base}}assets/styles.css">
+<script type="application/ld+json">{{@jsonld}}</script>
+</head>
+<body>
+<a class="skip" href="#main">{{skip}}</a>
+
+<header class="hdr" id="hdr">
+  <div class="hdr__in">
+    <a class="brand" href="{{@home}}" aria-label="Imidzh Beauty Studio">
+      <span class="brand__logo" role="img" aria-hidden="true"></span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="{{nav_menu}}">
+      <a href="#about">{{nav_about}}</a>
+      <a href="#services">{{nav_services}}</a>
+      <a href="#price">{{nav_price}}</a>
+      <a href="#award">{{nav_award}}</a>
+      <a href="#reviews">{{nav_reviews}}</a>
+      <a href="#contacts">{{nav_contacts}}</a>
+      <a class="nav__cta" href="#booking">{{hero_cta}}</a>
+    </nav>
+
+    <div class="hdr__right">
+      <div class="lang" role="group" aria-label="{{lang_label}}">{{@langLinks}}</div>
+      <a class="phone" href="tel:{{@phone_href}}" aria-label="{{call}} {{@phone}}">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+        <span>{{@phone}}</span>
+      </a>
+      <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="{{nav_menu}}">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ░░ HERO ░░ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+    <div class="hero__in">
+      <div class="hero__text">
+        <p class="eyebrow eyebrow--light">{{hero_eyebrow}}</p>
+        <h1 class="hero__title">
+          <span class="hero__l1">{{hero_t1}}</span>
+          <span class="hero__l2"><em>{{hero_t2}}</em></span>
+        </h1>
+        <p class="hero__lead">{{hero_text}}</p>
+        <div class="hero__btns">
+          <a class="btn btn--gold" href="#booking">{{hero_cta}} <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--ghost" href="#services">{{hero_cta2}}</a>
+        </div>
+      </div>
+
+      <div class="hero__art">
+        <div class="arch">
+          <div class="arch__img"{{@photoHero}}></div>
+          <span class="arch__crest" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+
+    <p class="hero__scroll" aria-hidden="true"><span>{{hero_scroll}}</span></p>
+  </section>
+
+  <div class="stack">
+
+    <!-- ░░ PERKS ░░ -->
+    <section class="perks" aria-label="{{about_eyebrow}}">
+      <ul class="perks__in">
+        <li class="reveal" style="--d:0ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 7.7l5.4-.8z"/></svg><span>{{perk1}}</span></li>
+        <li class="reveal" style="--d:90ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.4-3 8.3-7 10-4-1.7-7-5.6-7-10V6z"/></svg><span>{{perk2}}</span></li>
+        <li class="reveal" style="--d:180ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"/></svg><span>{{perk3}}</span></li>
+        <li class="reveal" style="--d:270ms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-4.2-7.6L21 6"/><path d="M12 7v5l3.5 2"/></svg><span>{{perk4}}</span></li>
+      </ul>
+    </section>
+
+    <!-- ░░ ABOUT ░░ -->
+    <section class="about" id="about">
+      <div class="wrap">
+        <p class="eyebrow center">{{about_eyebrow}}</p>
+        <h2 class="h2 merge">
+          <span class="merge__a">{{about_t1}}</span>
+          <span class="merge__b"><em>{{about_t2}}</em></span>
+        </h2>
+        <span class="rule" aria-hidden="true"></span>
+
+        <div class="about__grid">
+          <div class="about__art reveal">
+            <div class="arch arch--sm">
+              <div class="arch__img arch__img--2"{{@photoAbout}}></div>
+            </div>
+          </div>
+          <div class="about__text">
+            <p class="reveal" style="--d:60ms">{{about_p1}}</p>
+            <p class="reveal" style="--d:140ms">{{about_p2}}</p>
+            <p class="reveal" style="--d:220ms">{{about_p3}}</p>
+            <p class="sign reveal" style="--d:300ms">{{about_sign}}</p>
+
+            <ul class="stats reveal" style="--d:360ms">
+              <li><b>{{about_stat1_n}}</b><span>{{about_stat1_l}}</span></li>
+              <li><b>{{about_stat2_n}}</b><span>{{about_stat2_l}}</span></li>
+              <li><b>{{about_stat3_n}}</b><span>{{about_stat3_l}}</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ SERVICES ░░ -->
+    <section class="services" id="services">
+      <div class="wrap">
+        <p class="eyebrow center">{{services_eyebrow}}</p>
+        <h2 class="h2 merge">
+          <span class="merge__a">{{services_t1}}</span>
+          <span class="merge__b"><em>{{services_t2}}</em></span>
+        </h2>
+        <span class="rule" aria-hidden="true"></span>
+
+        <ul class="cards">{{@services}}</ul>
+        <p class="note center reveal">{{services_note}}</p>
+      </div>
+    </section>
+
+    <!-- ░░ PRICE ░░ -->
+    <section class="price" id="price">
+      <div class="wrap">
+        <p class="eyebrow center">{{price_eyebrow}}</p>
+        <h2 class="h2 merge">
+          <span class="merge__a">{{price_h1}}</span>
+          <span class="merge__b"><em>{{price_h2}}</em></span>
+        </h2>
+        <span class="rule" aria-hidden="true"></span>
+
+        <div class="price__grid">{{@price}}</div>
+        <p class="note center reveal">{{price_note}}</p>
+      </div>
+    </section>
+
+    <!-- ░░ AWARD ░░ -->
+    <section class="award" id="award">
+      <div class="wrap">
+        <p class="eyebrow eyebrow--light center">{{award_eyebrow}}</p>
+        <h2 class="h2 h2--light merge">
+          <span class="merge__a">{{award_t1}}</span>
+          <span class="merge__b"><em>{{award_t2}}</em></span>
+        </h2>
+        <span class="rule rule--light" aria-hidden="true"></span>
+
+        <div class="award__grid">
+          <div class="award__medal reveal">
+            <img src="{{@base}}assets/award.jpg" alt="{{award_badge}}" width="1100" height="1473" loading="lazy" decoding="async">
+            <span class="award__badge">{{award_badge}}</span>
+          </div>
+          <div class="award__text">
+            <p class="reveal" style="--d:80ms">{{award_p1}}</p>
+            <p class="reveal" style="--d:160ms">{{award_p2}}</p>
+            <ul class="award__m reveal" style="--d:240ms">
+              <li><b>{{award_m1_n}}</b><span>{{award_m1_l}}</span></li>
+              <li><b>{{award_m2_n}}</b><span>{{award_m2_l}}</span></li>
+              <li><b>{{award_m3_n}}</b><span>{{award_m3_l}}</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ REVIEWS ░░ -->
+    <section class="reviews" id="reviews">
+      <div class="wrap">
+        <p class="eyebrow center">{{reviews_eyebrow}}</p>
+        <h2 class="h2 merge">
+          <span class="merge__a">{{reviews_t1}}</span>
+          <span class="merge__b"><em>{{reviews_t2}}</em></span>
+        </h2>
+        <span class="rule" aria-hidden="true"></span>
+
+        <div class="slider">
+          <button class="slider__nav slider__nav--prev" type="button" data-dir="-1" aria-label="{{reviews_prev}}">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <ul class="slider__track" id="rv">{{@reviews}}</ul>
+          <button class="slider__nav slider__nav--next" type="button" data-dir="1" aria-label="{{reviews_next}}">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+        <p class="note center">{{reviews_note}}</p>
+      </div>
+    </section>
+
+    <!-- ░░ BOOKING ░░ -->
+    <section class="booking" id="booking">
+      <div class="wrap">
+        <div class="booking__grid">
+          <div class="booking__intro">
+            <p class="eyebrow eyebrow--light">{{booking_eyebrow}}</p>
+            <h2 class="h2 h2--light h2--left merge">
+              <span class="merge__a">{{booking_t1}}</span>
+              <span class="merge__b"><em>{{booking_t2}}</em></span>
+            </h2>
+            <p class="reveal" style="--d:80ms">{{booking_text}}</p>
+            <ul class="booking__facts reveal" style="--d:160ms">
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.4-7-11a7 7 0 1 1 14 0c0 5.6-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span>{{c_address}}</span></li>
+              <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><span>{{c_hours}}</span></li>
+            </ul>
+          </div>
+
+          <form class="form reveal" id="book" novalidate>
+            <div class="form__row">
+              <label class="field">
+                <span>{{f_name}} <i aria-hidden="true">*</i></span>
+                <input type="text" name="name" autocomplete="name" placeholder="{{f_name_ph}}" required>
+              </label>
+              <label class="field">
+                <span>{{f_phone}} <i aria-hidden="true">*</i></span>
+                <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 ___ ___ __ __" required>
+              </label>
+            </div>
+
+            <label class="field">
+              <span>{{f_service}}</span>
+              <select name="service">
+                <option value="">{{f_service_any}}</option>
+                {{@serviceOptions}}
+              </select>
+            </label>
+
+            <div class="form__row">
+              <label class="field">
+                <span>{{f_date}}</span>
+                <input type="date" name="date">
+              </label>
+              <label class="field">
+                <span>{{f_time}}</span>
+                <input type="time" name="time" step="900">
+              </label>
+            </div>
+
+            <label class="field">
+              <span>{{f_note}}</span>
+              <textarea name="note" rows="3" placeholder="{{f_note_ph}}"></textarea>
+            </label>
+
+            <p class="form__err" id="book-err" role="alert" hidden></p>
+            <a class="btn btn--gold btn--wide" id="book-send" href="https://wa.me/{{@whatsapp}}" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.3L2.5 21.5l4.3-1.1A11 11 0 1 0 20.5 3.5z"/><path d="M9.1 8.4c.25-.6.5-.6.78-.6h.6c.2 0 .45 0 .7.53l.85 2c.1.25.1.45 0 .62l-.43.6c-.17.2-.26.35-.1.6a8.6 8.6 0 0 0 2.05 2c.26.17.43.1.6-.08l.5-.6c.17-.17.35-.17.6-.08l1.9.87c.26.17.35.35.35.6v.52c0 .35-.17.7-.7.95-.43.26-1.02.35-1.7.17-2.5-.68-5.05-3.23-5.73-5.7-.17-.7-.08-1.3.17-1.73z"/></svg>
+              {{f_submit}}
+            </a>
+            <p class="form__hint">{{f_required}}</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ CONTACTS ░░ -->
+    <section class="contacts" id="contacts">
+      <div class="wrap">
+        <p class="eyebrow center">{{contacts_eyebrow}}</p>
+        <h2 class="h2 merge">
+          <span class="merge__a">{{contacts_t1}}</span>
+          <span class="merge__b"><em>{{contacts_t2}}</em></span>
+        </h2>
+        <span class="rule" aria-hidden="true"></span>
+
+        <div class="contacts__grid">
+          <ul class="contacts__list">
+            <li class="reveal">
+              <b>{{c_address_l}}</b>
+              <span>{{c_address}}</span>
+              <a class="link" href="https://2gis.kz/aktau/geo/{{@lon}}%2C{{@lat}}" target="_blank" rel="noopener">{{c_route}}
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </li>
+            <li class="reveal" style="--d:90ms">
+              <b>{{c_phone_l}}</b>
+              <a class="big" href="tel:{{@phone_href}}">{{@phone}}</a>
+            </li>
+            <li class="reveal" style="--d:180ms">
+              <b>{{c_hours_l}}</b>
+              <span>{{c_hours}}</span>
+            </li>
+            <li class="reveal" style="--d:270ms">
+              <b>{{c_social_l}}</b>
+              <div class="social">
+                <a href="https://wa.me/{{@whatsapp}}" target="_blank" rel="noopener" aria-label="WhatsApp">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.3L2.5 21.5l4.3-1.1A11 11 0 1 0 20.5 3.5z"/><path d="M9.1 8.4c.25-.6.5-.6.78-.6h.6c.2 0 .45 0 .7.53l.85 2c.1.25.1.45 0 .62l-.43.6c-.17.2-.26.35-.1.6a8.6 8.6 0 0 0 2.05 2c.26.17.43.1.6-.08l.5-.6c.17-.17.35-.17.6-.08l1.9.87c.26.17.35.35.35.6v.52c0 .35-.17.7-.7.95-.43.26-1.02.35-1.7.17-2.5-.68-5.05-3.23-5.73-5.7-.17-.7-.08-1.3.17-1.73z"/></svg>
+                </a>
+                <a href="{{@instagram}}" target="_blank" rel="noopener" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+                </a>
+              </div>
+            </li>
+          </ul>
+
+          <div class="map reveal">
+            <iframe
+              title="{{c_map_title}}"
+              src="https://www.openstreetmap.org/export/embed.html?bbox={{@bbox}}&amp;layer=mapnik&amp;marker={{@lat}}%2C{{@lon}}"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div class="map__flat">
+              <span class="map__pin" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 21s-7-5.4-7-11a7 7 0 1 1 14 0c0 5.6-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              </span>
+              <p>{{c_address}}</p>
+              <a class="btn btn--ghost btn--dark" href="https://www.openstreetmap.org/?mlat={{@lat}}&amp;mlon={{@lon}}#map=16/{{@lat}}/{{@lon}}" target="_blank" rel="noopener">{{c_route}}</a>
+            </div>
+            <p class="map__hint">{{c_map_hint}}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ░░ FOOTER ░░ -->
+    <footer class="ftr">
+      <div class="wrap ftr__in">
+        <div class="ftr__brand">
+          <span class="ftr__logo" role="img" aria-label="Imidzh Beauty Studio"></span>
+          <p>{{footer_text}}</p>
+        </div>
+        <nav class="ftr__col" aria-label="{{footer_nav}}">
+          <b>{{footer_nav}}</b>
+          <a href="#about">{{nav_about}}</a>
+          <a href="#services">{{nav_services}}</a>
+          <a href="#price">{{nav_price}}</a>
+          <a href="#award">{{nav_award}}</a>
+          <a href="#reviews">{{nav_reviews}}</a>
+          <a href="#booking">{{hero_cta}}</a>
+        </nav>
+        <div class="ftr__col">
+          <b>{{footer_services}}</b>
+          {{@footerServices}}
+        </div>
+        <div class="ftr__col">
+          <b>{{footer_contacts}}</b>
+          <a href="tel:{{@phone_href}}">{{@phone}}</a>
+          <a href="https://wa.me/{{@whatsapp}}" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="{{@instagram}}" target="_blank" rel="noopener">Instagram</a>
+          <span>{{c_address}}</span>
+        </div>
+      </div>
+      <div class="ftr__bottom">
+        <span>© <span id="yr">{{@year}}</span> Imidzh Beauty Studio. {{footer_rights}}</span>
+      </div>
+    </footer>
+
+  </div>
+</main>
+
+<!-- ░░ FLOATING ░░ -->
+<div class="dock">
+  <div class="dock__menu" id="chat-menu" hidden>
+    <a href="https://wa.me/{{@whatsapp}}" target="_blank" rel="noopener" class="dock__item dock__item--wa">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.3L2.5 21.5l4.3-1.1A11 11 0 1 0 20.5 3.5z"/><path d="M9.1 8.4c.25-.6.5-.6.78-.6h.6c.2 0 .45 0 .7.53l.85 2c.1.25.1.45 0 .62l-.43.6c-.17.2-.26.35-.1.6a8.6 8.6 0 0 0 2.05 2c.26.17.43.1.6-.08l.5-.6c.17-.17.35-.17.6-.08l1.9.87c.26.17.35.35.35.6v.52c0 .35-.17.7-.7.95-.43.26-1.02.35-1.7.17-2.5-.68-5.05-3.23-5.73-5.7-.17-.7-.08-1.3.17-1.73z"/></svg>
+      <span>{{chat_wa}}</span>
+    </a>
+    <a href="{{@instagram}}" target="_blank" rel="noopener" class="dock__item dock__item--ig">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+      <span>{{chat_ig}}</span>
+    </a>
+    <a href="tel:{{@phone_href}}" class="dock__item dock__item--tel">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.2 2.5.57 3.6a1 1 0 0 1-.25 1z"/></svg>
+      <span>{{chat_call}}</span>
+    </a>
+  </div>
+
+  <button class="dock__btn dock__btn--chat" id="chat" type="button" aria-expanded="false" aria-controls="chat-menu" aria-label="{{chat_open}}">
+    <svg class="i-chat" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" stroke="none" d="M12 3C6.75 3 2.5 6.6 2.5 11.1c0 2.4 1.2 4.5 3.1 6L4.4 21.5l4.9-2.5c.85.2 1.75.3 2.7.3 5.25 0 9.5-3.6 9.5-8.2S17.25 3 12 3zM8.3 9.8a1.3 1.3 0 100 2.6 1.3 1.3 0 000-2.6zm3.7 0a1.3 1.3 0 100 2.6 1.3 1.3 0 000-2.6zm3.7 0a1.3 1.3 0 100 2.6 1.3 1.3 0 000-2.6z"/></svg>
+    <svg class="i-x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+
+  <button class="dock__btn dock__btn--top" id="top" type="button" aria-label="{{top}}">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 12l6-6 6 6"/></svg>
+  </button>
+</div>
+
+<script src="{{@base}}assets/app.js" defer></script>
+</body>
+</html>

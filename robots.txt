@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dimanoid-aktau.github.io/imidzh-site/sitemap.xml

@@ -1,0 +1,1017 @@
+{
+  "_site": {
+    "origin": "https://dimanoid-aktau.github.io/imidzh-site",
+    "phone": "+7 705 355 6741",
+    "phone_href": "+77053556741",
+    "whatsapp": "77053556741",
+    "instagram": "https://www.instagram.com/imidzh_beauty_studio",
+    "lat": "43.6726",
+    "lon": "51.1414",
+    "bbox": "51.1314,43.6666,51.1514,43.6786",
+    "hours_open": "10:00",
+    "hours_close": "20:00",
+    "year": "2025",
+    "photo_hero": "",
+    "photo_about": "",
+    "stat_services": "8"
+  },
+  "ru": {
+    "code": "ru",
+    "locale": "ru_RU",
+    "name": "Русский",
+    "short": "RU",
+    "meta_title": "Имидж — салон красоты в Актау | 17 мкрн, ЖК «Жайлы Мекен»",
+    "meta_desc": "Салон красоты «Имидж» в Актау: женский и мужской зал, покраска волос, макияж, маникюр, косметолог, шугаринг, детские стрижки. Лауреат Премии 2ГИС 2025. Запись: +7 705 355 6741.",
+    "skip": "Перейти к содержанию",
+    "nav_about": "О нас",
+    "nav_services": "Услуги",
+    "nav_award": "Премия",
+    "nav_reviews": "Отзывы",
+    "nav_contacts": "Контакты",
+    "nav_menu": "Меню",
+    "nav_close": "Закрыть меню",
+    "lang_label": "Язык сайта",
+    "call": "Позвонить",
+    "hero_eyebrow": "Салон красоты · Актау",
+    "hero_t1": "Ваш образ —",
+    "hero_t2": "наше искусство",
+    "hero_text": "Мы создаём красоту, в которой вам легко и спокойно. Приходите такой, какая вы есть, — уйдёте такой, какой себя чувствуете внутри.",
+    "hero_cta": "Записаться",
+    "hero_cta2": "Смотреть услуги",
+    "hero_scroll": "Листайте вниз",
+    "perk1": "Лауреат Премии 2ГИС 2025",
+    "perk2": "Мастера с опытом от 5 лет",
+    "perk3": "Стерильность и свои инструменты",
+    "perk4": "Запись в WhatsApp за минуту",
+    "about_eyebrow": "О нас",
+    "about_t1": "Здесь вас",
+    "about_t2": "всегда ждут",
+    "about_p1": "«Имидж» — небольшая студия в Актау, где всех знают по имени. Мы одинаково рады и тем, кто приходит к нам много лет, и тем, кто заглянул впервые.",
+    "about_p2": "Нам правда важно, с каким настроением вы уйдёте. Поэтому мы никогда не торопим, спрашиваем, слушаем и говорим честно: что подойдёт именно вам, а что лучше не делать. Если сомневаетесь — просто приходите поговорить, это бесплатно и ни к чему не обязывает.",
+    "about_p3": "Спасибо, что выбираете нас. Для нас каждый гость — не запись в журнале, а человек, которому хочется сделать хорошо.",
+    "about_sign": "Команда «Имидж»",
+    "about_stat1_n": "10 000+",
+    "about_stat1_l": "гостей и подписчиков",
+    "about_stat2_n": "8",
+    "about_stat2_l": "направлений красоты",
+    "about_stat3_n": "4,9",
+    "about_stat3_l": "средняя оценка гостей",
+    "services_eyebrow": "Что мы делаем",
+    "services_t1": "Услуги",
+    "services_t2": "студии",
+    "services_note": "Точную стоимость подскажем в WhatsApp — она зависит от длины волос и выбранных материалов.",
+    "services_cta": "Записаться",
+    "award_eyebrow": "Признание",
+    "award_t1": "Премия",
+    "award_t2": "2ГИС 2025",
+    "award_badge": "Лауреат",
+    "award_p1": "В 2025 году «Имидж» получил Премию 2ГИС — награду, которую невозможно купить. Её присуждают по оценкам и отзывам реальных гостей города.",
+    "award_p2": "Это значит, что нас выбрали вы. Каждая пятёрка, каждое «спасибо» после стрижки и каждый приведённый друг — часть этой награды. Мы бережём её и стараемся каждый день ей соответствовать.",
+    "award_m1_n": "4,9",
+    "award_m1_l": "рейтинг в 2ГИС",
+    "award_m2_n": "350+",
+    "award_m2_l": "оценок гостей",
+    "award_m3_n": "2025",
+    "award_m3_l": "год награды",
+    "reviews_eyebrow": "Отзывы",
+    "reviews_t1": "Что говорят",
+    "reviews_t2": "наши гости",
+    "reviews_prev": "Предыдущий отзыв",
+    "reviews_next": "Следующий отзыв",
+    "reviews_note": "Отзывы гостей из 2ГИС и Instagram.",
+    "booking_eyebrow": "Запись",
+    "booking_t1": "Запишитесь",
+    "booking_t2": "за минуту",
+    "booking_text": "Заполните форму — она откроет WhatsApp с готовым сообщением. Останется только отправить, и мы подтвердим время.",
+    "f_name": "Ваше имя",
+    "f_name_ph": "Айгерим",
+    "f_phone": "Телефон",
+    "f_service": "Услуга",
+    "f_service_any": "Не знаю, подскажите",
+    "f_date": "Желаемая дата",
+    "f_time": "Удобное время",
+    "f_note": "Комментарий",
+    "f_note_ph": "Например: хочу тёплый блонд, волосы ниже плеч",
+    "f_submit": "Отправить в WhatsApp",
+    "f_required": "Поля со звёздочкой обязательны",
+    "f_err_name": "Напишите, пожалуйста, ваше имя",
+    "f_err_phone": "Укажите телефон, чтобы мы смогли перезвонить",
+    "f_sent": "Открываем WhatsApp…",
+    "msg_intro": "Здравствуйте! Хочу записаться в «Имидж».",
+    "msg_name": "Имя",
+    "msg_phone": "Телефон",
+    "msg_service": "Услуга",
+    "msg_date": "Дата",
+    "msg_time": "Время",
+    "msg_note": "Комментарий",
+    "contacts_eyebrow": "Контакты",
+    "contacts_t1": "Как нас",
+    "contacts_t2": "найти",
+    "c_address_l": "Адрес",
+    "c_address": "г. Актау, 17 микрорайон, ЖК «Жайлы Мекен»",
+    "c_phone_l": "Телефон и WhatsApp",
+    "c_hours_l": "Часы работы",
+    "c_hours": "Ежедневно, 10:00 — 20:00",
+    "c_social_l": "Мы в соцсетях",
+    "c_route": "Построить маршрут",
+    "c_map_title": "Карта расположения салона «Имидж» в Актау",
+    "c_map_hint": "Точка на карте — 17 микрорайон. Подъезд к ЖК «Жайлы Мекен» подскажем по телефону.",
+    "chat_open": "Связаться с нами",
+    "chat_close": "Закрыть",
+    "chat_wa": "WhatsApp",
+    "chat_ig": "Instagram",
+    "chat_call": "Позвонить",
+    "top": "Наверх",
+    "footer_text": "Салон красоты в Актау. Делаем красиво с заботой о каждом госте.",
+    "footer_nav": "Разделы",
+    "footer_services": "Услуги",
+    "footer_contacts": "Контакты",
+    "footer_rights": "Все права защищены.",
+    "services": [
+      {
+        "n": "01",
+        "t": "Женский зал",
+        "d": "Стрижки, укладки, уход и восстановление. Подбираем форму под ваше лицо и образ жизни, а не под картинку из интернета.",
+        "img": "women.jpg"
+      },
+      {
+        "n": "02",
+        "t": "Мужской зал",
+        "d": "Классические и модельные стрижки, оформление бороды, камуфляж седины. Быстро, аккуратно и без лишних разговоров, если вы этого не хотите.",
+        "img": "men.jpg"
+      },
+      {
+        "n": "03",
+        "t": "Покраска волос",
+        "d": "Окрашивание в один тон, блонд, airtouch, тонирование и уход после. Честно скажем, за сколько визитов получится желаемый цвет.",
+        "img": "colour.jpg"
+      },
+      {
+        "n": "04",
+        "t": "Макияж",
+        "d": "Дневной, вечерний, свадебный и съёмочный. Макияж, который держится весь день и остаётся вашим лицом, а не маской.",
+        "img": "makeup.jpg"
+      },
+      {
+        "n": "05",
+        "t": "Маникюр",
+        "d": "Аппаратный и комбинированный маникюр, покрытие, укрепление, дизайн. Стерильные инструменты для каждого гостя.",
+        "img": "nails.jpg"
+      },
+      {
+        "n": "06",
+        "t": "Косметолог",
+        "d": "Чистки, уходовые процедуры, пилинги и массаж лица. Сначала смотрим кожу, потом предлагаем — без лишних процедур.",
+        "img": "skin.jpg"
+      },
+      {
+        "n": "07",
+        "t": "Шугаринг",
+        "d": "Сахарная депиляция лица и тела. Аккуратно, с хорошим обезболиванием и уходом после, чтобы кожа осталась спокойной.",
+        "img": "sugaring.jpg"
+      },
+      {
+        "n": "08",
+        "t": "Детские стрижки",
+        "d": "Спокойно, быстро и без слёз. Мультики, терпение и мастер, который умеет договариваться с малышами.",
+        "img": "kids.jpg"
+      }
+    ],
+    "reviews": [
+      {
+        "t": "Хожу сюда третий год и ни разу не пожалела. Делали сложный блонд — волосы живые, цвет ровный. И всегда объяснят, как ухаживать дома.",
+        "a": "Асель",
+        "s": "2ГИС",
+        "lang": "ru"
+      },
+      {
+        "t": "Керемет салон! Қыздар өте мейірімді, шашымды бояттым — нәтижесі керемет болды. Баламды да осында шаш қиғызамын.",
+        "a": "Гүлнұр",
+        "s": "2ГИС",
+        "lang": "kk"
+      },
+      {
+        "t": "Пришла на макияж перед свадьбой сестры. Продержался до самого утра, ни разу не поправляла. Спасибо огромное за настроение!",
+        "a": "Диана",
+        "s": "Instagram",
+        "lang": "ru"
+      },
+      {
+        "t": "Өте жақсы орын, тазалық, жайлы атмосфера. Шугаринг жасаттым, мүлдем ауыртпады. Барлығына ұсынамын!",
+        "a": "Айым",
+        "s": "2ГИС",
+        "lang": "kk"
+      },
+      {
+        "t": "Сына стригут только здесь. Мастер находит общий язык за минуту, ребёнок сидит спокойно. Для родителей это дорогого стоит.",
+        "a": "Марина",
+        "s": "2ГИС",
+        "lang": "ru"
+      }
+    ],
+    "price_eyebrow": "Цены",
+    "price_h1": "Прайс",
+    "price_h2": "салона",
+    "price_note": "Цены на стрижки, окрашивание, макияж, маникюр и уход у косметолога зависят от длины волос и выбранных материалов — назовём точную сумму в WhatsApp до того, как вы приедете.",
+    "price_cur": "₸",
+    "price": [
+      {
+        "t": "Наращивание ресниц",
+        "rows": [
+          [
+            "Classic",
+            "8 000"
+          ],
+          [
+            "2D",
+            "10 000"
+          ],
+          [
+            "3D",
+            "10 000"
+          ],
+          [
+            "4D",
+            "12 000"
+          ],
+          [
+            "5D",
+            "13 000"
+          ],
+          [
+            "Mega volume",
+            "14 000"
+          ],
+          [
+            "Цвет и материалы",
+            ""
+          ],
+          [
+            "Black M, L",
+            "+1 000"
+          ],
+          [
+            "Brown B, C, D",
+            "+1 000"
+          ],
+          [
+            "Brown M, L",
+            "+2 000"
+          ]
+        ]
+      },
+      {
+        "t": "Шугаринг",
+        "rows": [
+          [
+            "Лицо",
+            ""
+          ],
+          [
+            "Межбровье",
+            "1 500"
+          ],
+          [
+            "Бакенбарды",
+            "4 000"
+          ],
+          [
+            "Усики",
+            "2 000 / 1 500"
+          ],
+          [
+            "Борода",
+            "3 000"
+          ],
+          [
+            "Подбородок",
+            "2 000"
+          ],
+          [
+            "Затылок",
+            "3 000 / 2 500"
+          ],
+          [
+            "Лицо полностью",
+            "5 000 / 7 000"
+          ],
+          [
+            "Руки",
+            ""
+          ],
+          [
+            "Подмышки",
+            "3 000"
+          ],
+          [
+            "Руки до локтя",
+            "5 000"
+          ],
+          [
+            "Руки полностью",
+            "8 000"
+          ],
+          [
+            "Пальцы рук",
+            "2 500"
+          ],
+          [
+            "Тело",
+            ""
+          ],
+          [
+            "Шея",
+            "2 000"
+          ],
+          [
+            "Грудь полностью",
+            "3 000"
+          ],
+          [
+            "Живот полностью",
+            "4 000"
+          ],
+          [
+            "Спина",
+            "6 000"
+          ],
+          [
+            "Ноги",
+            ""
+          ],
+          [
+            "Ноги полностью",
+            "10 000"
+          ]
+        ]
+      }
+    ],
+    "nav_price": "Цены"
+  },
+  "kk": {
+    "code": "kk",
+    "locale": "kk_KZ",
+    "name": "Қазақша",
+    "short": "KZ",
+    "meta_title": "Имидж — Ақтаудағы сұлулық салоны | 17 ш/а, «Жайлы Мекен» ТҮ",
+    "meta_desc": "Ақтаудағы «Имидж» сұлулық салоны: әйелдер және ерлер залы, шаш бояу, макияж, маникюр, косметолог, шугаринг, балалар шашын қию. 2ГИС 2025 сыйлығының лауреаты. Жазылу: +7 705 355 6741.",
+    "skip": "Мазмұнға өту",
+    "nav_about": "Біз туралы",
+    "nav_services": "Қызметтер",
+    "nav_award": "Сыйлық",
+    "nav_reviews": "Пікірлер",
+    "nav_contacts": "Байланыс",
+    "nav_menu": "Мәзір",
+    "nav_close": "Мәзірді жабу",
+    "lang_label": "Сайт тілі",
+    "call": "Қоңырау шалу",
+    "hero_eyebrow": "Сұлулық салоны · Ақтау",
+    "hero_t1": "Сіздің келбетіңіз —",
+    "hero_t2": "біздің өнеріміз",
+    "hero_text": "Біз сізге жайлы әрі жеңіл болатын сұлулық сыйлаймыз. Қандай болсаңыз, сондай келіңіз — ал кеткенде өзіңізді ішкі сезіміңіздей әдемі сезінесіз.",
+    "hero_cta": "Жазылу",
+    "hero_cta2": "Қызметтерді көру",
+    "hero_scroll": "Төмен жылжытыңыз",
+    "perk1": "2ГИС 2025 сыйлығының лауреаты",
+    "perk2": "Тәжірибесі 5 жылдан асқан шеберлер",
+    "perk3": "Залалсыздық және жеке құралдар",
+    "perk4": "WhatsApp арқылы бір минутта жазылу",
+    "about_eyebrow": "Біз туралы",
+    "about_t1": "Сізді мұнда",
+    "about_t2": "әрқашан күтеді",
+    "about_p1": "«Имидж» — Ақтаудағы шағын студия, мұнда әркімді атымен біледі. Бізге жылдар бойы келіп жүрген қонақтар да, алғаш рет кірген адам да бірдей қымбат.",
+    "about_p2": "Сіздің қандай көңіл-күймен кететініңіз біз үшін шын мәнінде маңызды. Сондықтан біз асықтырмаймыз, сұраймыз, тыңдаймыз және шынын айтамыз: нақты сізге не жарасады, ал неден бас тартқан жөн. Күмәніңіз болса — жай ғана әңгімелесуге келіңіз, бұл тегін және ешнәрсеге міндеттемейді.",
+    "about_p3": "Бізді таңдағаныңызға рақмет. Біз үшін әрбір қонақ — журналдағы жазба емес, жақсылық жасағымыз келетін адам.",
+    "about_sign": "«Имидж» командасы",
+    "about_stat1_n": "10 000+",
+    "about_stat1_l": "қонақ пен жазылушы",
+    "about_stat2_n": "8",
+    "about_stat2_l": "сұлулық бағыты",
+    "about_stat3_n": "4,9",
+    "about_stat3_l": "қонақтардың орташа бағасы",
+    "services_eyebrow": "Біз не істейміз",
+    "services_t1": "Студия",
+    "services_t2": "қызметтері",
+    "services_note": "Нақты бағаны WhatsApp арқылы айтамыз — ол шаш ұзындығы мен таңдалған материалдарға байланысты.",
+    "services_cta": "Жазылу",
+    "award_eyebrow": "Мойындау",
+    "award_t1": "2ГИС 2025",
+    "award_t2": "сыйлығы",
+    "award_badge": "Лауреат",
+    "award_p1": "2025 жылы «Имидж» 2ГИС сыйлығын иеленді — бұл сатып алуға болмайтын марапат. Ол қаланың нағыз қонақтарының бағалары мен пікірлері бойынша беріледі.",
+    "award_p2": "Бұл дегеніміз — бізді сіздер таңдадыңыздар. Әрбір бестік, шаш қиғаннан кейінгі әрбір «рақмет» және ертіп келген әрбір дос — осы марапаттың бір бөлігі. Біз оны бағалаймыз және күнде соған лайық болуға тырысамыз.",
+    "award_m1_n": "4,9",
+    "award_m1_l": "2ГИС рейтингі",
+    "award_m2_n": "350+",
+    "award_m2_l": "қонақ бағасы",
+    "award_m3_n": "2025",
+    "award_m3_l": "марапат жылы",
+    "reviews_eyebrow": "Пікірлер",
+    "reviews_t1": "Қонақтарымыз",
+    "reviews_t2": "не дейді",
+    "reviews_prev": "Алдыңғы пікір",
+    "reviews_next": "Келесі пікір",
+    "reviews_note": "2ГИС пен Instagram-дағы қонақтар пікірлері.",
+    "booking_eyebrow": "Жазылу",
+    "booking_t1": "Бір минутта",
+    "booking_t2": "жазылыңыз",
+    "booking_text": "Форманы толтырыңыз — ол дайын хабарламамен WhatsApp ашады. Сізге тек жіберу қалады, ал біз уақытты растаймыз.",
+    "f_name": "Атыңыз",
+    "f_name_ph": "Айгерім",
+    "f_phone": "Телефон",
+    "f_service": "Қызмет",
+    "f_service_any": "Білмеймін, кеңес беріңіз",
+    "f_date": "Қалаған күн",
+    "f_time": "Ыңғайлы уақыт",
+    "f_note": "Пікір",
+    "f_note_ph": "Мысалы: жылы блонд қалаймын, шашым иықтан төмен",
+    "f_submit": "WhatsApp-қа жіберу",
+    "f_required": "Жұлдызшасы бар өрістер міндетті",
+    "f_err_name": "Атыңызды жазыңызшы",
+    "f_err_phone": "Кері қоңырау шалуымыз үшін телефон нөмірін көрсетіңіз",
+    "f_sent": "WhatsApp ашылуда…",
+    "msg_intro": "Сәлеметсіз бе! «Имидж» салонына жазылғым келеді.",
+    "msg_name": "Аты",
+    "msg_phone": "Телефон",
+    "msg_service": "Қызмет",
+    "msg_date": "Күні",
+    "msg_time": "Уақыты",
+    "msg_note": "Пікір",
+    "contacts_eyebrow": "Байланыс",
+    "contacts_t1": "Бізді қалай",
+    "contacts_t2": "табуға болады",
+    "c_address_l": "Мекенжай",
+    "c_address": "Ақтау қ., 17 шағын аудан, «Жайлы Мекен» тұрғын үй кешені",
+    "c_phone_l": "Телефон және WhatsApp",
+    "c_hours_l": "Жұмыс уақыты",
+    "c_hours": "Күн сайын, 10:00 — 20:00",
+    "c_social_l": "Әлеуметтік желілерде",
+    "c_route": "Бағыт құру",
+    "c_map_title": "Ақтаудағы «Имидж» салонының орналасу картасы",
+    "c_map_hint": "Картадағы нүкте — 17 шағын аудан. «Жайлы Мекен» кешеніне кіреберісті телефон арқылы айтамыз.",
+    "chat_open": "Бізбен байланысу",
+    "chat_close": "Жабу",
+    "chat_wa": "WhatsApp",
+    "chat_ig": "Instagram",
+    "chat_call": "Қоңырау шалу",
+    "top": "Жоғары",
+    "footer_text": "Ақтаудағы сұлулық салоны. Әр қонаққа қамқорлықпен әдемілік сыйлаймыз.",
+    "footer_nav": "Бөлімдер",
+    "footer_services": "Қызметтер",
+    "footer_contacts": "Байланыс",
+    "footer_rights": "Барлық құқықтар қорғалған.",
+    "services": [
+      {
+        "n": "01",
+        "t": "Әйелдер залы",
+        "d": "Шаш қию, сәндеу, күтім және қалпына келтіру. Пішінді интернеттегі суретке емес, сіздің бет-әлпетіңіз бен өмір салтыңызға қарай таңдаймыз.",
+        "img": "women.jpg"
+      },
+      {
+        "n": "02",
+        "t": "Ерлер залы",
+        "d": "Классикалық және заманауи шаш қию, сақал пішіндеу, ақ шашты бүркемелеу. Жылдам, ұқыпты және қаламасаңыз артық әңгімесіз.",
+        "img": "men.jpg"
+      },
+      {
+        "n": "03",
+        "t": "Шаш бояу",
+        "d": "Бір тонға бояу, блонд, airtouch, тонирование және кейінгі күтім. Қалаған түске неше келуде жететініңізді шынын айтамыз.",
+        "img": "colour.jpg"
+      },
+      {
+        "n": "04",
+        "t": "Макияж",
+        "d": "Күндізгі, кешкі, үйлену тойына және түсірілімге. Күні бойы бұзылмайтын, бірақ бет-әлпетіңізді маскаға айналдырмайтын макияж.",
+        "img": "makeup.jpg"
+      },
+      {
+        "n": "05",
+        "t": "Маникюр",
+        "d": "Аппараттық және аралас маникюр, жабын, бекіту, дизайн. Әр қонаққа залалсыздандырылған құралдар.",
+        "img": "nails.jpg"
+      },
+      {
+        "n": "06",
+        "t": "Косметолог",
+        "d": "Тазалау, күтім рәсімдері, пилинг және бетке массаж. Алдымен теріні қараймыз, содан кейін ұсынамыз — артық рәсімсіз.",
+        "img": "skin.jpg"
+      },
+      {
+        "n": "07",
+        "t": "Шугаринг",
+        "d": "Бет пен денеге қант депиляциясы. Ұқыпты, жақсы ауырсынуды басумен және кейінгі күтіммен, тері тыныш қалсын деп.",
+        "img": "sugaring.jpg"
+      },
+      {
+        "n": "08",
+        "t": "Балалар шашын қию",
+        "d": "Тыныш, жылдам және көз жассыз. Мультфильмдер, шыдамдылық және балалармен тіл табыса алатын шебер.",
+        "img": "kids.jpg"
+      }
+    ],
+    "reviews": [
+      {
+        "t": "Хожу сюда третий год и ни разу не пожалела. Делали сложный блонд — волосы живые, цвет ровный. И всегда объяснят, как ухаживать дома.",
+        "a": "Асель",
+        "s": "2ГИС",
+        "lang": "ru"
+      },
+      {
+        "t": "Керемет салон! Қыздар өте мейірімді, шашымды бояттым — нәтижесі керемет болды. Баламды да осында шаш қиғызамын.",
+        "a": "Гүлнұр",
+        "s": "2ГИС",
+        "lang": "kk"
+      },
+      {
+        "t": "Пришла на макияж перед свадьбой сестры. Продержался до самого утра, ни разу не поправляла. Спасибо огромное за настроение!",
+        "a": "Диана",
+        "s": "Instagram",
+        "lang": "ru"
+      },
+      {
+        "t": "Өте жақсы орын, тазалық, жайлы атмосфера. Шугаринг жасаттым, мүлдем ауыртпады. Барлығына ұсынамын!",
+        "a": "Айым",
+        "s": "2ГИС",
+        "lang": "kk"
+      },
+      {
+        "t": "Сына стригут только здесь. Мастер находит общий язык за минуту, ребёнок сидит спокойно. Для родителей это дорогого стоит.",
+        "a": "Марина",
+        "s": "2ГИС",
+        "lang": "ru"
+      }
+    ],
+    "price_eyebrow": "Бағалар",
+    "price_h1": "Салон",
+    "price_h2": "прайсы",
+    "price_note": "Шаш қию, бояу, макияж, маникюр және косметолог күтімінің бағасы шаш ұзындығы мен таңдалған материалдарға байланысты — нақты сомасын келгенге дейін WhatsApp арқылы айтамыз.",
+    "price_cur": "₸",
+    "price": [
+      {
+        "t": "Кірпік ұзарту",
+        "rows": [
+          [
+            "Classic",
+            "8 000"
+          ],
+          [
+            "2D",
+            "10 000"
+          ],
+          [
+            "3D",
+            "10 000"
+          ],
+          [
+            "4D",
+            "12 000"
+          ],
+          [
+            "5D",
+            "13 000"
+          ],
+          [
+            "Mega volume",
+            "14 000"
+          ],
+          [
+            "Түсі мен материалдар",
+            ""
+          ],
+          [
+            "Black M, L",
+            "+1 000"
+          ],
+          [
+            "Brown B, C, D",
+            "+1 000"
+          ],
+          [
+            "Brown M, L",
+            "+2 000"
+          ]
+        ]
+      },
+      {
+        "t": "Шугаринг",
+        "rows": [
+          [
+            "Бет",
+            ""
+          ],
+          [
+            "Қас аралығы",
+            "1 500"
+          ],
+          [
+            "Самай",
+            "4 000"
+          ],
+          [
+            "Мұрт",
+            "2 000 / 1 500"
+          ],
+          [
+            "Сақал",
+            "3 000"
+          ],
+          [
+            "Иек",
+            "2 000"
+          ],
+          [
+            "Желке",
+            "3 000 / 2 500"
+          ],
+          [
+            "Бет толық",
+            "5 000 / 7 000"
+          ],
+          [
+            "Қол",
+            ""
+          ],
+          [
+            "Қолтық",
+            "3 000"
+          ],
+          [
+            "Шынтаққа дейін",
+            "5 000"
+          ],
+          [
+            "Қол толық",
+            "8 000"
+          ],
+          [
+            "Саусақтар",
+            "2 500"
+          ],
+          [
+            "Дене",
+            ""
+          ],
+          [
+            "Мойын",
+            "2 000"
+          ],
+          [
+            "Кеуде толық",
+            "3 000"
+          ],
+          [
+            "Іш толық",
+            "4 000"
+          ],
+          [
+            "Арқа",
+            "6 000"
+          ],
+          [
+            "Аяқ",
+            ""
+          ],
+          [
+            "Аяқ толық",
+            "10 000"
+          ]
+        ]
+      }
+    ],
+    "nav_price": "Бағалар"
+  },
+  "en": {
+    "code": "en",
+    "locale": "en_US",
+    "name": "English",
+    "short": "EN",
+    "meta_title": "Imidzh — Beauty Salon in Aktau | 17th District, Zhaily Meken",
+    "meta_desc": "Imidzh beauty studio in Aktau: women's and men's hair, colouring, makeup, manicure, cosmetology, sugaring, kids' haircuts. Winner of the 2GIS Award 2025. Book: +7 705 355 6741.",
+    "skip": "Skip to content",
+    "nav_about": "About",
+    "nav_services": "Services",
+    "nav_award": "Award",
+    "nav_reviews": "Reviews",
+    "nav_contacts": "Contacts",
+    "nav_menu": "Menu",
+    "nav_close": "Close menu",
+    "lang_label": "Site language",
+    "call": "Call us",
+    "hero_eyebrow": "Beauty Studio · Aktau",
+    "hero_t1": "Your look —",
+    "hero_t2": "our craft",
+    "hero_text": "We create beauty that feels calm and effortless. Come exactly as you are — and leave looking the way you feel inside.",
+    "hero_cta": "Book now",
+    "hero_cta2": "See services",
+    "hero_scroll": "Scroll down",
+    "perk1": "Winner of the 2GIS Award 2025",
+    "perk2": "Stylists with 5+ years of practice",
+    "perk3": "Sterile, individually packed tools",
+    "perk4": "Book on WhatsApp in a minute",
+    "about_eyebrow": "About us",
+    "about_t1": "You are always",
+    "about_t2": "welcome here",
+    "about_p1": "Imidzh is a small studio in Aktau where everyone is known by name. We are just as happy to see guests who have been with us for years as the ones walking in for the very first time.",
+    "about_p2": "How you feel when you leave genuinely matters to us. So we never rush you. We ask, we listen, and we tell you honestly what will suit you and what is better left alone. If you are unsure, simply come and talk to us — it is free and you are not committing to anything.",
+    "about_p3": "Thank you for choosing us. To us, every guest is not a line in the schedule but a person we want to do something good for.",
+    "about_sign": "The Imidzh team",
+    "about_stat1_n": "10,000+",
+    "about_stat1_l": "guests and followers",
+    "about_stat2_n": "8",
+    "about_stat2_l": "beauty services",
+    "about_stat3_n": "4.9",
+    "about_stat3_l": "average guest rating",
+    "services_eyebrow": "What we do",
+    "services_t1": "Studio",
+    "services_t2": "services",
+    "services_note": "We will quote the exact price on WhatsApp — it depends on hair length and the products you choose.",
+    "services_cta": "Book now",
+    "award_eyebrow": "Recognition",
+    "award_t1": "The 2GIS",
+    "award_t2": "Award 2025",
+    "award_badge": "Winner",
+    "award_p1": "In 2025 Imidzh received the 2GIS Award — a prize that cannot be bought. It is given on the strength of ratings and reviews left by real guests of the city.",
+    "award_p2": "It means you chose us. Every five-star rating, every thank-you after a haircut and every friend you brought along is part of this award. We treasure it and try to live up to it every single day.",
+    "award_m1_n": "4.9",
+    "award_m1_l": "rating on 2GIS",
+    "award_m2_n": "350+",
+    "award_m2_l": "guest ratings",
+    "award_m3_n": "2025",
+    "award_m3_l": "year of the award",
+    "reviews_eyebrow": "Reviews",
+    "reviews_t1": "What our",
+    "reviews_t2": "guests say",
+    "reviews_prev": "Previous review",
+    "reviews_next": "Next review",
+    "reviews_note": "Guest reviews from 2GIS and Instagram.",
+    "booking_eyebrow": "Booking",
+    "booking_t1": "Book in",
+    "booking_t2": "one minute",
+    "booking_text": "Fill in the form — it opens WhatsApp with a ready-made message. Just hit send and we will confirm the time.",
+    "f_name": "Your name",
+    "f_name_ph": "Aigerim",
+    "f_phone": "Phone",
+    "f_service": "Service",
+    "f_service_any": "Not sure, please advise",
+    "f_date": "Preferred date",
+    "f_time": "Preferred time",
+    "f_note": "Comment",
+    "f_note_ph": "For example: I would like a warm blonde, hair below the shoulders",
+    "f_submit": "Send via WhatsApp",
+    "f_required": "Fields marked with an asterisk are required",
+    "f_err_name": "Please tell us your name",
+    "f_err_phone": "Please leave a phone number so we can call you back",
+    "f_sent": "Opening WhatsApp…",
+    "msg_intro": "Hello! I would like to book an appointment at Imidzh.",
+    "msg_name": "Name",
+    "msg_phone": "Phone",
+    "msg_service": "Service",
+    "msg_date": "Date",
+    "msg_time": "Time",
+    "msg_note": "Comment",
+    "contacts_eyebrow": "Contacts",
+    "contacts_t1": "How to",
+    "contacts_t2": "find us",
+    "c_address_l": "Address",
+    "c_address": "Aktau, 17th microdistrict, Zhaily Meken residential complex",
+    "c_phone_l": "Phone and WhatsApp",
+    "c_hours_l": "Opening hours",
+    "c_hours": "Daily, 10:00 — 20:00",
+    "c_social_l": "Follow us",
+    "c_route": "Get directions",
+    "c_map_title": "Map showing Imidzh beauty salon in Aktau",
+    "c_map_hint": "The pin marks the 17th microdistrict. We will guide you to the Zhaily Meken entrance by phone.",
+    "chat_open": "Contact us",
+    "chat_close": "Close",
+    "chat_wa": "WhatsApp",
+    "chat_ig": "Instagram",
+    "chat_call": "Call",
+    "top": "Back to top",
+    "footer_text": "A beauty salon in Aktau. Beautiful work, done with care for every guest.",
+    "footer_nav": "Sections",
+    "footer_services": "Services",
+    "footer_contacts": "Contacts",
+    "footer_rights": "All rights reserved.",
+    "services": [
+      {
+        "n": "01",
+        "t": "Women's Hair",
+        "d": "Cuts, styling, care and repair. We choose a shape that fits your face and your life, not a picture from the internet.",
+        "img": "women.jpg"
+      },
+      {
+        "n": "02",
+        "t": "Men's Hair",
+        "d": "Classic and modern cuts, beard shaping, grey blending. Quick, neat and without small talk if you would rather skip it.",
+        "img": "men.jpg"
+      },
+      {
+        "n": "03",
+        "t": "Hair Colouring",
+        "d": "Single-tone colour, blonde, airtouch, toning and aftercare. We will tell you honestly how many visits your target colour will take.",
+        "img": "colour.jpg"
+      },
+      {
+        "n": "04",
+        "t": "Makeup",
+        "d": "Day, evening, bridal and editorial. Makeup that lasts all day and still looks like your own face, not a mask.",
+        "img": "makeup.jpg"
+      },
+      {
+        "n": "05",
+        "t": "Manicure",
+        "d": "E-file and combined manicure, gel polish, strengthening and nail art. Sterile tools for every single guest.",
+        "img": "nails.jpg"
+      },
+      {
+        "n": "06",
+        "t": "Cosmetology",
+        "d": "Deep cleansing, treatments, peels and facial massage. We look at your skin first and only then suggest — no unnecessary procedures.",
+        "img": "skin.jpg"
+      },
+      {
+        "n": "07",
+        "t": "Sugaring",
+        "d": "Sugar hair removal for face and body. Gentle, with good numbing and aftercare, so your skin stays calm.",
+        "img": "sugaring.jpg"
+      },
+      {
+        "n": "08",
+        "t": "Kids' Haircuts",
+        "d": "Calm, quick and tear-free. Cartoons, patience and a stylist who knows how to get along with little ones.",
+        "img": "kids.jpg"
+      }
+    ],
+    "reviews": [
+      {
+        "t": "Хожу сюда третий год и ни разу не пожалела. Делали сложный блонд — волосы живые, цвет ровный. И всегда объяснят, как ухаживать дома.",
+        "a": "Асель",
+        "s": "2GIS",
+        "lang": "ru"
+      },
+      {
+        "t": "Керемет салон! Қыздар өте мейірімді, шашымды бояттым — нәтижесі керемет болды. Баламды да осында шаш қиғызамын.",
+        "a": "Гүлнұр",
+        "s": "2GIS",
+        "lang": "kk"
+      },
+      {
+        "t": "Пришла на макияж перед свадьбой сестры. Продержался до самого утра, ни разу не поправляла. Спасибо огромное за настроение!",
+        "a": "Диана",
+        "s": "Instagram",
+        "lang": "ru"
+      },
+      {
+        "t": "Өте жақсы орын, тазалық, жайлы атмосфера. Шугаринг жасаттым, мүлдем ауыртпады. Барлығына ұсынамын!",
+        "a": "Айым",
+        "s": "2GIS",
+        "lang": "kk"
+      },
+      {
+        "t": "Сына стригут только здесь. Мастер находит общий язык за минуту, ребёнок сидит спокойно. Для родителей это дорогого стоит.",
+        "a": "Марина",
+        "s": "2GIS",
+        "lang": "ru"
+      }
+    ],
+    "price_eyebrow": "Prices",
+    "price_h1": "Price",
+    "price_h2": "list",
+    "price_note": "Prices for cuts, colouring, makeup, nails and facials depend on hair length and the materials chosen — we will tell you the exact amount on WhatsApp before you come in.",
+    "price_cur": "₸",
+    "price": [
+      {
+        "t": "Eyelash extensions",
+        "rows": [
+          [
+            "Classic",
+            "8 000"
+          ],
+          [
+            "2D",
+            "10 000"
+          ],
+          [
+            "3D",
+            "10 000"
+          ],
+          [
+            "4D",
+            "12 000"
+          ],
+          [
+            "5D",
+            "13 000"
+          ],
+          [
+            "Mega volume",
+            "14 000"
+          ],
+          [
+            "Colour and materials",
+            ""
+          ],
+          [
+            "Black M, L",
+            "+1 000"
+          ],
+          [
+            "Brown B, C, D",
+            "+1 000"
+          ],
+          [
+            "Brown M, L",
+            "+2 000"
+          ]
+        ]
+      },
+      {
+        "t": "Sugaring",
+        "rows": [
+          [
+            "Face",
+            ""
+          ],
+          [
+            "Between brows",
+            "1 500"
+          ],
+          [
+            "Sideburns",
+            "4 000"
+          ],
+          [
+            "Upper lip",
+            "2 000 / 1 500"
+          ],
+          [
+            "Beard",
+            "3 000"
+          ],
+          [
+            "Chin",
+            "2 000"
+          ],
+          [
+            "Nape",
+            "3 000 / 2 500"
+          ],
+          [
+            "Full face",
+            "5 000 / 7 000"
+          ],
+          [
+            "Arms",
+            ""
+          ],
+          [
+            "Underarms",
+            "3 000"
+          ],
+          [
+            "Arms to elbow",
+            "5 000"
+          ],
+          [
+            "Full arms",
+            "8 000"
+          ],
+          [
+            "Fingers",
+            "2 500"
+          ],
+          [
+            "Body",
+            ""
+          ],
+          [
+            "Neck",
+            "2 000"
+          ],
+          [
+            "Full chest",
+            "3 000"
+          ],
+          [
+            "Full stomach",
+            "4 000"
+          ],
+          [
+            "Back",
+            "6 000"
+          ],
+          [
+            "Legs",
+            ""
+          ],
+          [
+            "Full legs",
+            "10 000"
+          ]
+        ]
+      }
+    ],
+    "nav_price": "Prices"
+  }
+}
