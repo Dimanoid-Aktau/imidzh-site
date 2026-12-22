@@ -339,7 +339,7 @@ section{padding:clamp(64px,8vw,116px) 0}
    ───────────────────────────────────────────── */
 .services{background:linear-gradient(to bottom,var(--cream),#EFE6D2)}
 .cards{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(18px,1.7vw,26px);list-style:none;margin:0;padding:0}
-.card{flex:1 1 262px;max-width:300px;
+.card{flex:1 1 330px;max-width:396px;
   position:relative;display:flex;flex-direction:column;
   padding:clamp(26px,2.4vw,36px);
   background:rgba(255,255,255,.58);
