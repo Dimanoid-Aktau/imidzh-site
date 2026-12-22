@@ -20,6 +20,7 @@
   --wrap:1220px;
   --fs:clamp(15px,1.06vw,16.5px);
   --pad:clamp(20px, 5vw, 64px);
+  --pad-wide:clamp(20px, 6vw, 100px);
   --hdr-h:84px;
   --r:28px;
   --ease:cubic-bezier(.16,1,.3,1);
@@ -85,7 +86,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-l
 
 .hdr__in{
   position:relative;height:100%;
-  padding-inline:var(--pad);
+  padding-inline:var(--pad-wide);
   display:flex;align-items:center;justify-content:space-between;gap:clamp(20px,3vw,48px);
 }
 
@@ -161,7 +162,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-l
 }
 
 .hero__in{
-  width:100%;padding-inline:var(--pad);
+  width:100%;padding-inline:var(--pad-wide);
   display:grid;grid-template-columns:minmax(0,min(640px,52vw));align-items:center;
 }
 
@@ -705,15 +706,15 @@ section{padding:clamp(64px,8vw,116px) 0}
 
 /* ── прайс ─────────────────────────────────────────────── */
 .price{background:linear-gradient(to bottom,var(--cream),#EFE6D2)}
-.price__sec + .price__sec{margin-top:clamp(42px,4vw,64px)}
+.price__sec + .price__sec{margin-top:clamp(30px,2.6vw,40px)}
 .price__st{
-  margin:0 0 22px;text-align:center;
+  margin:0 0 16px;text-align:center;
   font:400 clamp(24px,2.2vw,32px)/1.2 var(--serif);color:var(--green);
 }
-.price__cols{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(16px,1.6vw,24px)}
+.price__cols{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:clamp(14px,1.3vw,20px)}
 .pcard{
-  flex:1 1 250px;max-width:300px;
-  padding:clamp(20px,2vw,28px);border-radius:var(--r);
+  flex:0 1 350px;max-width:350px;
+  padding:22px 24px;border-radius:var(--r);
   background:rgba(255,255,255,.66);border:1px solid rgba(199,164,90,.3);
 }
 .pcard__t{
@@ -721,10 +722,13 @@ section{padding:clamp(64px,8vw,116px) 0}
   font:500 11.5px/1.3 var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gold);
 }
 .pcard__l{margin:0}
-.pcard__r{display:flex;align-items:baseline;gap:10px;padding:7px 0}
+.pcard__r{display:flex;align-items:baseline;gap:10px;padding:5px 0}
 .pcard__r dt{flex:0 1 auto;font-size:var(--fs);color:var(--ink)}
 .pcard__r::after{
   content:'';flex:1 1 auto;min-width:14px;height:0;
   border-bottom:1px dotted rgba(31,65,56,.3);transform:translateY(-3px);
 }
 .pcard__r dd{margin:0;order:3;font-size:var(--fs);font-weight:500;color:var(--green);white-space:nowrap}
+
+/* четыре блока по 350 в ряд — иначе «Ноги» уезжают на отдельную строку */
+.price .wrap{max-width:1500px}
