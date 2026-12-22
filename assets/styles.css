@@ -706,7 +706,8 @@ section{padding:clamp(64px,8vw,116px) 0}
 
 /* ── прайс ─────────────────────────────────────────────── */
 .price{background:linear-gradient(to bottom,var(--cream),#EFE6D2)}
-.price .wrap{max-width:1360px}
+.price .wrap{max-width:1300px}
+.price{padding-block:clamp(56px,5vw,80px)}
 .price__sec + .price__sec{margin-top:34px}
 
 /* заголовок услуги и линия до края — вместо рамок вокруг каждой группы */
@@ -717,8 +718,8 @@ section{padding:clamp(64px,8vw,116px) 0}
 .price__st::after{content:'';flex:1 1 auto;height:1px;background:rgba(199,164,90,.5)}
 
 .price__cols{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,290px));
-  justify-content:space-between;align-items:start;gap:4px clamp(24px,2.6vw,44px);
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,270px));
+  justify-content:space-between;align-items:start;gap:4px clamp(20px,2vw,30px);
 }
 .pcard{padding:0;background:none;border:0}
 .pcard__t{
