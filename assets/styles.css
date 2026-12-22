@@ -20,7 +20,7 @@
   --wrap:1220px;
   --fs:clamp(15px,1.06vw,16.5px);
   --pad:clamp(20px, 5vw, 64px);
-  --pad-wide:clamp(20px, 7vw, 100px);
+  --pad-wide:clamp(20px, 13vw, 200px);
   --hdr-h:84px;
   --r:28px;
   --ease:cubic-bezier(.16,1,.3,1);
@@ -343,8 +343,10 @@ section{padding:clamp(64px,8vw,116px) 0}
    SERVICES
    ───────────────────────────────────────────── */
 .services{background:linear-gradient(to bottom,var(--cream),#EFE6D2)}
+/* три карточки по 450 в ряд не помещаются в обычный контейнер */
+.services .wrap{max-width:1520px}
 .cards{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(18px,1.7vw,26px);list-style:none;margin:0;padding:0}
-.card{flex:1 1 330px;max-width:396px;
+.card{flex:0 1 450px;max-width:450px;
   position:relative;display:flex;flex-direction:column;
   padding:clamp(26px,2.4vw,36px);
   background:rgba(255,255,255,.58);
