@@ -711,7 +711,7 @@ section{padding:clamp(64px,8vw,116px) 0}
   margin:0 0 16px;text-align:center;
   font:400 clamp(24px,2.2vw,32px)/1.2 var(--serif);color:var(--green);
 }
-.price__cols{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:clamp(14px,1.3vw,20px)}
+.price__cols{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;gap:14px}
 .pcard{
   flex:0 1 350px;max-width:350px;
   padding:22px 24px;border-radius:var(--r);
@@ -731,4 +731,4 @@ section{padding:clamp(64px,8vw,116px) 0}
 .pcard__r dd{margin:0;order:3;font-size:var(--fs);font-weight:500;color:var(--green);white-space:nowrap}
 
 /* четыре блока по 350 в ряд — иначе «Ноги» уезжают на отдельную строку */
-.price .wrap{max-width:1500px}
+.price .wrap{max-width:1620px}
