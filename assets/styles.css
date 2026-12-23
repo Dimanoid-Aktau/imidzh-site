@@ -470,10 +470,11 @@ section{padding:clamp(64px,8vw,116px) 0}
 }
 .booking .wrap{position:relative}
 .booking__bloom{
-  position:absolute;right:20px;top:50%;transform:translateY(-50%);
+  position:absolute;top:50%;transform:translateY(-50%);
   z-index:0;pointer-events:none;
-  /* растёт в свободное поле справа от формы; где поля нет — цветка нет */
-  width:clamp(0px,calc((100vw - 1220px) / 2 + 70px),380px);
+  /* крупный всегда; где поля справа мало — уходит за край экрана, как в макете */
+  right:clamp(-150px,calc((100vw - 1700px) / 2),20px);
+  width:clamp(300px,26vw,420px);
   aspect-ratio:8841.3/11395.4;color:var(--gold);
 }
 .booking__grid{position:relative;z-index:1}
@@ -693,7 +694,7 @@ section{padding:clamp(64px,8vw,116px) 0}
   .booking__facts li{justify-content:center;text-align:left}
   .ftr__in{grid-template-columns:1fr 1fr}
   .ftr__brand{grid-column:1/-1}
-  .ftr__flower{display:none}
+  .ftr__flower,.booking__bloom{display:none}
 }
 
 @media (max-width:640px){
