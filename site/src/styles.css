@@ -473,7 +473,7 @@ section{padding:clamp(64px,8vw,116px) 0}
   position:absolute;right:20px;top:50%;transform:translateY(-50%);
   z-index:0;pointer-events:none;
   /* растёт в свободное поле справа от формы; где поля нет — цветка нет */
-  width:clamp(0px,calc((100vw - 1220px) / 2 + 40px),360px);
+  width:clamp(0px,calc((100vw - 1220px) / 2 + 70px),380px);
   aspect-ratio:8841.3/11395.4;color:var(--gold);
 }
 .booking__grid{position:relative;z-index:1}
