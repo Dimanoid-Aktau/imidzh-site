@@ -62,7 +62,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-l
 .center{text-align:center}
 
 /* ── Logo masks (colour set in CSS, one PNG per shape) ───────── */
-.brand__logo,.arch__crest,.ftr__logo,.ftr__flower{
+.brand__logo,.arch__crest,.ftr__logo,.ftr__flower,.booking__bloom{
   display:block;
   background-color:currentColor;
   -webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;
@@ -72,6 +72,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-l
 .brand__logo,.ftr__logo{-webkit-mask-image:url(logo-full.svg);mask-image:url(logo-full.svg)}
 .arch__crest{-webkit-mask-image:url(logo-crest.svg);mask-image:url(logo-crest.svg)}
 .ftr__flower{-webkit-mask-image:url(flower.svg);mask-image:url(flower.svg)}
+.booking__bloom{-webkit-mask-image:url(bloom.svg);mask-image:url(bloom.svg)}
 
 /* ─────────────────────────────────────────────
    HEADER
@@ -468,6 +469,12 @@ section{padding:clamp(64px,8vw,116px) 0}
   background:radial-gradient(70% 60% at 15% 85%,rgba(221,177,167,.16),transparent 65%);
 }
 .booking .wrap{position:relative}
+.booking__bloom{
+  position:absolute;right:-11%;top:50%;transform:translateY(-50%);
+  z-index:0;pointer-events:none;
+  width:clamp(190px,25%,330px);aspect-ratio:8841.3/11395.4;color:var(--gold);
+}
+.booking__grid{position:relative;z-index:1}
 .booking__intro p{color:var(--cream)}
 .booking .booking__facts li{color:var(--cream)}
 .booking .booking__facts svg{color:var(--gold-l)}

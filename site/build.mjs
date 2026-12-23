@@ -171,7 +171,7 @@ for (const l of LANGS) console.log(`  ${DIR[l] || './'}index.html`, render(l), '
 mkdirSync(out('assets'), { recursive: true });
 copyFileSync(src('styles.css'), out('assets/styles.css'));
 copyFileSync(src('app.js'), out('assets/app.js'));
-for (const f of ['logo-full.svg', 'logo-crest.svg', 'logo-word.svg', 'flower.svg'])
+for (const f of ['logo-full.svg', 'logo-crest.svg', 'logo-word.svg', 'flower.svg', 'bloom.svg'])
   copyFileSync(src(f), out(`assets/${f}`));
 for (const f of readdirSync(src('photos')))
   copyFileSync(src(`photos/${f}`), out(`assets/${f}`));

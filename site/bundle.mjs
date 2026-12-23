@@ -24,7 +24,7 @@ const dataUri = (file, mime) =>
   `data:${mime};base64,${readFileSync(dist(`assets/${file}`)).toString('base64')}`;
 
 const svg = Object.fromEntries(
-  ['logo-full.svg', 'logo-crest.svg', 'logo-word.svg']
+  ['logo-full.svg', 'logo-crest.svg', 'logo-word.svg', 'flower.svg', 'bloom.svg']
     .map((f) => [f, dataUri(f, 'image/svg+xml')]),
 );
 const favicon = dataUri('favicon.png', 'image/png');
