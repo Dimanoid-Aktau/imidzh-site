@@ -636,7 +636,7 @@ section{padding:clamp(64px,8vw,116px) 0}
   .nav{
     position:fixed;inset:0;left:auto;top:0;transform:none;
     width:min(360px,86vw);height:100dvh;
-    flex-direction:column;justify-content:center;align-items:flex-start;gap:4px;
+    flex-direction:column;justify-content:center;align-items:stretch;gap:4px;text-align:center;
     padding:90px 34px 34px;
     background:linear-gradient(160deg,var(--green),var(--green-d));
     border-left:1px solid rgba(199,164,90,.3);
@@ -689,7 +689,11 @@ section{padding:clamp(64px,8vw,116px) 0}
   .hero__title{font-size:clamp(38px,11vw,56px)}
   .btn{width:100%;padding:0 22px}
   .hero__btns{flex-direction:column;width:100%}
-  .brand__logo{width:36px;height:42px;-webkit-mask-image:url(logo-crest.svg);mask-image:url(logo-crest.svg)}
+  .brand__logo{width:148px;height:53px}
+  .hdr.is-stuck .brand__logo{width:128px;height:46px}
+  .phone{display:none}                       /* телефон есть в меню и в контактах */
+  .hdr__right{gap:10px}
+  .hdr__in{gap:12px}
   .lang a{padding:5px 8px;font-size:10.5px}
   .perks__in{grid-template-columns:1fr}
   .perks__in li{border-left:0!important;padding:14px 0!important}
@@ -756,4 +760,12 @@ section{padding:clamp(64px,8vw,116px) 0}
 @media (max-width:640px){
   .price__cols{grid-template-columns:1fr}
   .price__st{white-space:normal}
+}
+
+/* ── мобильная версия: главный экран целиком, своё фото ── */
+@media (max-width:640px){
+  .hero{min-height:100svh;padding:calc(var(--hdr-h) + 40px) 0 90px}
+  .hero__bg{background-image:url('hero-m.jpg');background-position:center}
+  /* плашка больше не наезжает на фото */
+  .stack{margin-top:0;border-radius:32px 32px 0 0;box-shadow:none}
 }
