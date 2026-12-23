@@ -804,7 +804,8 @@ html,body{overflow-x:hidden}
 
 /* ── мобильная главная: текст слева, кнопки внизу, лицо не затемняем ── */
 @media (max-width:640px){
-  .hero{justify-content:flex-start;padding:calc(var(--hdr-h) + 120px) 0 150px}
+  .hero{justify-content:flex-start;
+    padding:calc(var(--hdr-h) + 40px) 0 calc(210px + env(safe-area-inset-bottom, 0px))}
   .hero__in{text-align:left;flex:1 1 auto;align-content:stretch}
   .hero__text{display:flex;flex-direction:column;align-items:flex-start;height:100%}
   /* текст держим на зелёной половине, чтобы не лежал на лице */
