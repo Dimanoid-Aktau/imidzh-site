@@ -134,18 +134,33 @@
 
     /* map: some hosts block third-party frames — fall back to address + link */
     const frame = $('.map iframe');
-    if (frame) {
+    if (frame && frame.dataset.src) {
       const box = frame.closest('.map');
       let loaded = false;
       frame.addEventListener('load', () => { loaded = true; box.classList.remove('is-flat'); });
-      // кадр ленивый: грузиться он начинает, только когда карта подходит к экрану,
-      // поэтому ждём не с открытия страницы, а с этого момента
+
+      // адрес ставим сами, когда карта уже на экране: иначе кадр рисует себя
+      // по размеру, которого у него ещё нет, и карта выходит крошечной
+      const show = () => {
+        if (frame.src) return;
+        frame.src = frame.dataset.src;
+        setTimeout(() => { if (!loaded) box.classList.add('is-flat'); }, 8000);
+      };
       const watch = new IntersectionObserver((entries) => {
         if (!entries.some((e) => e.isIntersecting)) return;
         watch.disconnect();
-        setTimeout(() => { if (!loaded) box.classList.add('is-flat'); }, 7000);
-      }, { rootMargin: '300px' });
+        show();
+      }, { rootMargin: '200px' });
       watch.observe(box);
+
+      // поворот экрана меняет ширину — кадр перерисовываем под новый размер
+      let w = box.clientWidth, t;
+      addEventListener('resize', () => {
+        if (!frame.src || Math.abs(box.clientWidth - w) < 60) return;
+        w = box.clientWidth;
+        clearTimeout(t);
+        t = setTimeout(() => { frame.src = frame.dataset.src; }, 400);
+      });
     }
 
     /* footer year */
