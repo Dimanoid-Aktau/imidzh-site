@@ -769,3 +769,11 @@ section{padding:clamp(64px,8vw,116px) 0}
   /* плашка больше не наезжает на фото */
   .stack{margin-top:0;border-radius:32px 32px 0 0;box-shadow:none}
 }
+
+/* ── мобильное меню: на весь экран, пункты по центру ── */
+@media (max-width:640px){
+  .nav{width:100%;padding:96px 28px 34px;align-items:center}
+  .nav a{max-width:320px}
+}
+/* выехавшая панель меню не должна давать боковую прокрутку */
+html,body{overflow-x:hidden}
