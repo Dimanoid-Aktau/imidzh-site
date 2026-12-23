@@ -774,6 +774,8 @@ section{padding:clamp(64px,8vw,116px) 0}
 @media (max-width:640px){
   .nav{width:100%;padding:96px 28px 34px;align-items:center}
   .nav a{max-width:320px}
+  /* меню открыто во весь экран — логотип и языки остаются поверх него */
+  .brand,.hdr__right{position:relative;z-index:1}
 }
 /* выехавшая панель меню не должна давать боковую прокрутку */
 html,body{overflow-x:hidden}
