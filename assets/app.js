@@ -141,6 +141,7 @@
       const map = L.map(live, {
         center: [lat, lon], zoom: 16,
         scrollWheelZoom: false,          // колесо прокручивает страницу, а не карту
+        dragging: !L.Browser.mobile,     // одним пальцем листается страница; карта — двумя
         attributionControl: false,
       });
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19 }).addTo(map);
