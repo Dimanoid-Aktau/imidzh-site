@@ -800,3 +800,26 @@ html,body{overflow-x:hidden}
   .ftr__brand p{margin-inline:auto}
   .ftr__col{align-items:center}
 }
+
+/* ── мобильная главная: текст слева, кнопки внизу, лицо не затемняем ── */
+@media (max-width:640px){
+  .hero{justify-content:flex-start;padding-bottom:104px}
+  .hero__in{text-align:left}
+  .hero__text{display:flex;flex-direction:column;align-items:flex-start;flex:1 1 auto}
+  .hero__lead{margin-inline:0}
+  .eyebrow::after{display:none}
+  /* кнопки — вниз, на уровень кружка чата */
+  .hero__btns{margin-top:auto;width:100%}
+
+  /* слева плотная зелень под текст, справа лицо остаётся ярким */
+  .hero__bg{background-position:72% center}
+  .hero__bg::after{background:
+    linear-gradient(180deg, rgba(21,44,38,.5) 0%, rgba(21,44,38,0) 26%),
+    linear-gradient(96deg,
+      rgba(21,44,38,.95) 0%,
+      rgba(21,44,38,.88) 26%,
+      rgba(21,44,38,.6) 48%,
+      rgba(21,44,38,.22) 70%,
+      rgba(21,44,38,.04) 88%,
+      rgba(21,44,38,0) 100%)}
+}
