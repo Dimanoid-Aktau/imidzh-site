@@ -1,6 +1,7 @@
 /* Renders one template into three stand-alone language pages.
    node build.mjs   →   dist/index.html (ru), dist/kk/, dist/en/      */
 
+import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -14,6 +15,9 @@ const tpl = readFileSync(src('template.html'), 'utf8');
 const S = i18n._site;
 const LANGS = ['ru', 'kk', 'en'];
 const DIR = { ru: '', kk: 'kk/', en: 'en/' };
+
+// отпечаток файла: меняется только когда меняется содержимое
+const stamp = (f) => createHash('sha1').update(readFileSync(f)).digest('hex').slice(0, 8);
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;')
   .replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -42,6 +46,8 @@ function render(code) {
     lon: S.lon,
     bbox: S.bbox,
     year: S.year,
+    vCss: stamp(src('styles.css')),
+    vJs: stamp(src('app.js')),
     photoHero: S.photo_hero ? ` style="--photo:url('${S.photo_hero}')"` : '',  // путь от styles.css
     photoAbout: S.photo_about ? ` style="--photo:url('${S.photo_about}')"` : '',  // путь от styles.css
 

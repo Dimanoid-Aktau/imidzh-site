@@ -41,8 +41,8 @@ for (const [from, to] of Object.entries(PAGES)) {
   // замена строкой съела бы $$ в коде (это спецсимвол String.replace) —
   // поэтому везде функция: она отдаёт текст как есть
   html = html
-    .replace(/<link rel="stylesheet" href="[^"]*assets\/styles\.css">/, () => `<style>\n${cssInline}\n</style>`)
-    .replace(/<script src="[^"]*assets\/app\.js" defer><\/script>/, () => `<script>\n${js}\n</script>`)
+    .replace(/<link rel="stylesheet" href="[^"]*assets\/styles\.css[^"]*">/, () => `<style>\n${cssInline}\n</style>`)
+    .replace(/<script src="[^"]*assets\/app\.js[^"]*" defer><\/script>/, () => `<script>\n${js}\n</script>`)
     .replace(/href="[^"]*assets\/favicon\.png"/g, () => `href="${favicon}"`)
     .replace(/content="[^"]*assets\/og\.jpg"/g, () => `content="${favicon}"`);
 
