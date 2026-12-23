@@ -779,3 +779,24 @@ section{padding:clamp(64px,8vw,116px) 0}
 }
 /* выехавшая панель меню не должна давать боковую прокрутку */
 html,body{overflow-x:hidden}
+
+/* ── мобильная версия: всё по центру экрана ── */
+@media (max-width:640px){
+  .perks__in li{justify-content:center;text-align:center}
+
+  .about__text{text-align:center}
+  .about__text p{max-width:none;margin-inline:auto}
+
+  /* три цифры в один ряд */
+  .stats{justify-content:space-between;gap:10px}
+  .stats li{flex:1 1 0;min-width:0;align-items:center;text-align:center}
+  .stats b{font-size:24px}
+  .stats span{max-width:none;font-size:11px;letter-spacing:.03em}
+
+  .contacts__list li{text-align:center}
+  .social{justify-content:center}
+
+  .ftr__in{text-align:center;justify-items:center}
+  .ftr__brand p{margin-inline:auto}
+  .ftr__col{align-items:center}
+}
