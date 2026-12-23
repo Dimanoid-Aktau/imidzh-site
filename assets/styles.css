@@ -470,9 +470,11 @@ section{padding:clamp(64px,8vw,116px) 0}
 }
 .booking .wrap{position:relative}
 .booking__bloom{
-  position:absolute;right:-11%;top:50%;transform:translateY(-50%);
+  position:absolute;right:20px;top:50%;transform:translateY(-50%);
   z-index:0;pointer-events:none;
-  width:clamp(190px,25%,330px);aspect-ratio:8841.3/11395.4;color:var(--gold);
+  /* растёт в свободное поле справа от формы; где поля нет — цветка нет */
+  width:clamp(0px,calc((100vw - 1220px) / 2 + 40px),360px);
+  aspect-ratio:8841.3/11395.4;color:var(--gold);
 }
 .booking__grid{position:relative;z-index:1}
 .booking__intro p{color:var(--cream)}
