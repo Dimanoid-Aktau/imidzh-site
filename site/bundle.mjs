@@ -43,6 +43,8 @@ for (const [from, to] of Object.entries(PAGES)) {
   html = html
     .replace(/<link rel="stylesheet" href="[^"]*assets\/styles\.css[^"]*">/, () => `<style>\n${cssInline}\n</style>`)
     .replace(/<script src="[^"]*assets\/app\.js[^"]*" defer><\/script>/, () => `<script>\n${js}\n</script>`)
+    .replace(/<link rel="stylesheet" href="[^"]*assets\/leaflet\.css">/, () => `<style>\n${readFileSync(dist('assets/leaflet.css'), 'utf8')}\n</style>`)
+    .replace(/<script src="[^"]*assets\/leaflet\.js" defer><\/script>/, () => `<script>\n${readFileSync(dist('assets/leaflet.js'), 'utf8')}\n</script>`)
     .replace(/href="[^"]*assets\/favicon\.png"/g, () => `href="${favicon}"`)
     .replace(/content="[^"]*assets\/og\.jpg"/g, () => `content="${favicon}"`);
 

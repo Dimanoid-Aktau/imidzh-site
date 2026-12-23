@@ -175,6 +175,8 @@ for (const f of ['logo-full.svg', 'logo-crest.svg', 'logo-word.svg', 'flower.svg
   copyFileSync(src(f), out(`assets/${f}`));
 for (const f of readdirSync(src('photos')))
   copyFileSync(src(`photos/${f}`), out(`assets/${f}`));
+for (const f of readdirSync(src('vendor')))
+  copyFileSync(src(`vendor/${f}`), out(`assets/${f}`));
 
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">

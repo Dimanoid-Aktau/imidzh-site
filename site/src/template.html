@@ -25,6 +25,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap">
 <script>document.documentElement.className="js"</script>
 <link rel="stylesheet" href="{{@base}}assets/styles.css?v={{@vCss}}">
+  <link rel="stylesheet" href="{{@base}}assets/leaflet.css">
+  <script src="{{@base}}assets/leaflet.js" defer></script>
 <script type="application/ld+json">{{@jsonld}}</script>
 </head>
 <body>
@@ -294,11 +296,10 @@
             </li>
           </ul>
 
-          <div class="map reveal">
-            <a class="map__img" href="https://www.openstreetmap.org/?mlat={{@lat}}&amp;mlon={{@lon}}#map=17/{{@lat}}/{{@lon}}" target="_blank" rel="noopener">
-              <img src="{{@base}}assets/map.jpg" alt="{{c_map_title}}" width="1000" height="640" loading="lazy" decoding="async">
-              <span class="map__go">{{c_route}}</span>
-            </a>
+          <div class="map reveal" data-lat="{{@lat}}" data-lon="{{@lon}}">
+            <img class="map__img" src="{{@base}}assets/map.jpg" alt="{{c_map_title}}" width="1000" height="640" decoding="async">
+            <div class="map__live" aria-hidden="true"></div>
+            <a class="map__go" href="https://www.openstreetmap.org/?mlat={{@lat}}&amp;mlon={{@lon}}#map=17/{{@lat}}/{{@lon}}" target="_blank" rel="noopener">{{c_route}}</a>
             <p class="map__cc">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></p>
             <p class="map__hint">{{c_map_hint}}</p>
           </div>

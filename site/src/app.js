@@ -133,6 +133,31 @@
     form.addEventListener('submit', (e) => { e.preventDefault(); send.click(); });
 
     /* map: some hosts block third-party frames — fall back to address + link */
+    /* карта: картинка видна сразу, Leaflet поднимается поверх, когда готов */
+    const mapBox = $('.map');
+    if (mapBox && window.L) {
+      const lat = +mapBox.dataset.lat, lon = +mapBox.dataset.lon;
+      const live = mapBox.querySelector('.map__live');
+      const map = L.map(live, {
+        center: [lat, lon], zoom: 16,
+        scrollWheelZoom: false,          // колесо прокручивает страницу, а не карту
+        attributionControl: false,
+      });
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19 }).addTo(map);
+      L.circleMarker([lat, lon], {
+        radius: 11, color: '#1F4138', weight: 3, fillColor: '#C7A45A', fillOpacity: 1,
+      }).addTo(map);
+      map.whenReady(() => {
+        // размер контейнера известен только после раскладки
+        requestAnimationFrame(() => {
+          map.invalidateSize();
+          live.classList.add('is-on');
+          mapBox.classList.add('is-live');
+        });
+      });
+      addEventListener('resize', () => map.invalidateSize());
+    }
+
     /* footer year */
     const yr = $('#yr');
     if (yr) yr.textContent = String(new Date().getFullYear());
