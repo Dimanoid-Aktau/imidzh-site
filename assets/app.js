@@ -133,30 +133,6 @@
     form.addEventListener('submit', (e) => { e.preventDefault(); send.click(); });
 
     /* map: some hosts block third-party frames — fall back to address + link */
-    const frame = $('.map iframe');
-    if (frame && frame.dataset.src) {
-      const box = frame.closest('.map');
-      let loaded = false;
-      frame.addEventListener('load', () => { loaded = true; box.classList.remove('is-flat'); });
-
-      // адрес ставим сами, после того как страница разложена: кадр с loading="lazy"
-      // успевал нарисовать себя раньше, чем узнавал свою ширину, и карта выходила крошечной
-      const load = () => {
-        frame.src = frame.dataset.src;
-        setTimeout(() => { if (!loaded) box.classList.add('is-flat'); }, 9000);
-      };
-      requestAnimationFrame(() => requestAnimationFrame(load));
-
-      // поворот экрана меняет ширину — перерисовываем под новый размер
-      let w = box.clientWidth, t;
-      addEventListener('resize', () => {
-        if (Math.abs(box.clientWidth - w) < 60) return;
-        w = box.clientWidth;
-        clearTimeout(t);
-        t = setTimeout(() => { frame.src = frame.dataset.src; }, 400);
-      });
-    }
-
     /* footer year */
     const yr = $('#yr');
     if (yr) yr.textContent = String(new Date().getFullYear());

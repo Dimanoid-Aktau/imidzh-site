@@ -295,17 +295,11 @@
           </ul>
 
           <div class="map reveal">
-            <iframe
-              title="{{c_map_title}}"
-              data-src="https://www.openstreetmap.org/export/embed.html?bbox={{@bbox}}&amp;layer=mapnik&amp;marker={{@lat}}%2C{{@lon}}"
-              referrerpolicy="no-referrer-when-downgrade"></iframe>
-            <div class="map__flat">
-              <span class="map__pin" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M12 21s-7-5.4-7-11a7 7 0 1 1 14 0c0 5.6-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
-              </span>
-              <p>{{c_address}}</p>
-              <a class="btn btn--ghost btn--dark" href="https://www.openstreetmap.org/?mlat={{@lat}}&amp;mlon={{@lon}}#map=16/{{@lat}}/{{@lon}}" target="_blank" rel="noopener">{{c_route}}</a>
-            </div>
+            <a class="map__img" href="https://www.openstreetmap.org/?mlat={{@lat}}&amp;mlon={{@lon}}#map=17/{{@lat}}/{{@lon}}" target="_blank" rel="noopener">
+              <img src="{{@base}}assets/map.jpg" alt="{{c_map_title}}" width="1000" height="640" loading="lazy" decoding="async">
+              <span class="map__go">{{c_route}}</span>
+            </a>
+            <p class="map__cc">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></p>
             <p class="map__hint">{{c_map_hint}}</p>
           </div>
         </div>
